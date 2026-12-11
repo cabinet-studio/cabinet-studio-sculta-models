@@ -1,0 +1,241 @@
+{
+  "format_version": 1,
+  "source_units": "mm",
+  "glb_units": "m",
+  "source_axis": "+Z",
+  "glb_axis": "+Y",
+  "source_to_glb": {
+    "scale": 0.001,
+    "axes": [
+      "x",
+      "z",
+      "-y"
+    ]
+  },
+  "assets": [
+    {
+      "id": "iso20-er16",
+      "family": "iso_collet_chuck",
+      "interface": "ISO20",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso20-er16.sculta",
+        "glb": "exports/glb/iso20-er16.glb",
+        "step": "exports/step/iso20-er16.step",
+        "svg": "exports/blueprints/iso20-er16.svg",
+        "front": "exports/previews/iso20-er16-front.png",
+        "iso": "exports/previews/iso20-er16-iso.png",
+        "quad": "exports/previews/iso20-er16-quad.png",
+        "metadata": "metadata/iso20-er16.json",
+        "validation": "validation/iso20-er16.json"
+      },
+      "sha256": {
+        "source": "2e2052103f65a1bb5109c18f77f2b64473b406a9faa8258d8560c1f730eef525",
+        "glb": "f438ca5e332471cd30dc01a7300e687eb67ee7e0c81e1c2ca4f78709ef412768",
+        "step": "6e1d2702ea5188bbbcdc024b9d9ba31c0f5623f63517347434b44c3ef345c6f5",
+        "svg": "41a5781effd8fa401c5907eb5fa54af390e2d35dd4eaa3d0f35bf0f8aaf8d150",
+        "front": "dc21fcb40a49baef3658b694ffbbefba011cc90f6511f95adb9f1e2ed9482709",
+        "iso": "c9bb45253b5bf95d55d52677ee7fd83c306037254bbaca72972e5493a7d03550",
+        "quad": "d6ebe4dcae1ff8a07b28ee205d2afc920eadbe5aa0b0e6848bde6dcf01835bfc",
+        "metadata": "545c5d69b225d913260471c7d0cb0af6b41ecb3f847aea3a9a8996da7175ab16",
+        "validation": "0cddf9cdd0aec94788f6b0d85ddae0d76ba67f8805974bef6f603563ec8ef917"
+      }
+    },
+    {
+      "id": "iso20-er20",
+      "family": "iso_collet_chuck",
+      "interface": "ISO20",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso20-er20.sculta",
+        "glb": "exports/glb/iso20-er20.glb",
+        "step": "exports/step/iso20-er20.step",
+        "svg": "exports/blueprints/iso20-er20.svg",
+        "front": "exports/previews/iso20-er20-front.png",
+        "iso": "exports/previews/iso20-er20-iso.png",
+        "quad": "exports/previews/iso20-er20-quad.png",
+        "metadata": "metadata/iso20-er20.json",
+        "validation": "validation/iso20-er20.json"
+      },
+      "sha256": {
+        "source": "edccfb222b6a5954e5d12b4f9957b2ccd3b6277510376fc37139e2d1e13cda47",
+        "glb": "e3e76fdae23e524a6b64ccfc80899d54b68f13713a550aaded78264eb936e5d4",
+        "step": "86e3e6a55a6f9c443a5b9e0d36c99ee97b4b4d3f1185260ab60a8d4da783f654",
+        "svg": "2abeda4669b2e54586a1f0fa3c90f422cf54c8844e10b987d0b99944846a6f60",
+        "front": "6641916587043dc3e138946aa99518651969672b626dec5b0ed188e71821d8cb",
+        "iso": "1a83df6575f615ce5435a4ff9e8ee6589f96c290ee87cbf76a0966a573363019",
+        "quad": "9534a51bba2e53933b60ac5afcf1f672df020a4a71a2ecf07189bcef52c91175",
+        "metadata": "4508c101ed65625f6cb1f4369c34df2966beeedc5f1e1b09e8155c43856d55f6",
+        "validation": "986a8549ac91a861da0bc4aa6dbd3fc245e885bb60ec20825cd14789c262975b"
+      }
+    },
+    {
+      "id": "iso30-er16",
+      "family": "iso_collet_chuck",
+      "interface": "ISO30",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso30-er16.sculta",
+        "glb": "exports/glb/iso30-er16.glb",
+        "step": "exports/step/iso30-er16.step",
+        "svg": "exports/blueprints/iso30-er16.svg",
+        "front": "exports/previews/iso30-er16-front.png",
+        "iso": "exports/previews/iso30-er16-iso.png",
+        "quad": "exports/previews/iso30-er16-quad.png",
+        "metadata": "metadata/iso30-er16.json",
+        "validation": "validation/iso30-er16.json"
+      },
+      "sha256": {
+        "source": "e6cbf924c8b907b2444284b3454350851abfaac0e4277478faa53a2c79e80121",
+        "glb": "ea4ded2128479f9d3341c851d7d32f56f74fb8beb9d93a472258652e8e92eb5a",
+        "step": "d4a68cbc57af3ed92206bd5108367f8ad6d4315de935fb6184a6a58ab1d8a2f3",
+        "svg": "8a7c62c753dfb129328afbeb980e1494687bb631a698a41a9648496a86269c23",
+        "front": "dc8c114ea9544543a2957a0c5f9c82709b3fd6a014f31442b2104851d3c6f4ad",
+        "iso": "fc8befd392ea05807433601e033d6fc18e3d7c7b13203f1babe705382712663d",
+        "quad": "90e837941f4dd343435b3c86d941ced3b673c24992d1443b3070d9fc0fe6b7b5",
+        "metadata": "b4789a87130b9f96a94439af22d31825614df4507346f5bcf37254cfccbea929",
+        "validation": "308242bb735a354716b36a38d37ef0ffbcd9dfada66a1051ba84ad76fd44cdc6"
+      }
+    },
+    {
+      "id": "iso30-er20",
+      "family": "iso_collet_chuck",
+      "interface": "ISO30",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso30-er20.sculta",
+        "glb": "exports/glb/iso30-er20.glb",
+        "step": "exports/step/iso30-er20.step",
+        "svg": "exports/blueprints/iso30-er20.svg",
+        "front": "exports/previews/iso30-er20-front.png",
+        "iso": "exports/previews/iso30-er20-iso.png",
+        "quad": "exports/previews/iso30-er20-quad.png",
+        "metadata": "metadata/iso30-er20.json",
+        "validation": "validation/iso30-er20.json"
+      },
+      "sha256": {
+        "source": "be26be58858610065be8a3310debee1fe9679b410ddaed3351dae02b8a6ff716",
+        "glb": "4ae3a6d1d8d826909eb63e9d1e2abbe3023ab2f1f90267032b695e11c969de3e",
+        "step": "ea569d04aeaf20c07cdb1f67addfdca3d31363a365fbd44ec78be2ba65b34136",
+        "svg": "059d596f7f4ef7151f4c55f6e9d670a6677e12493a19bc2de178cae392dbc928",
+        "front": "c6ade7186839483a52aeca2a5b5a376f2f30d5321e30b0532794c1d20a82b029",
+        "iso": "cf29d52561903711ee7c999b8c2db4af9fbad5e1746536b9fa61a47427df6d90",
+        "quad": "d071b28704e4d91de9f58a7120c616470865b2a085f755ede3af77779310adb9",
+        "metadata": "c26258993e192eba8fbd7cf0c8271d7fd205ddfdbeb7218b1a376e27a7b781a5",
+        "validation": "2a182fb5a69feccf2de7de5f438ee01cc6d6e85dd22f1ee5fe91e9a8b708e969"
+      }
+    },
+    {
+      "id": "iso30-er25",
+      "family": "iso_collet_chuck",
+      "interface": "ISO30",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso30-er25.sculta",
+        "glb": "exports/glb/iso30-er25.glb",
+        "step": "exports/step/iso30-er25.step",
+        "svg": "exports/blueprints/iso30-er25.svg",
+        "front": "exports/previews/iso30-er25-front.png",
+        "iso": "exports/previews/iso30-er25-iso.png",
+        "quad": "exports/previews/iso30-er25-quad.png",
+        "metadata": "metadata/iso30-er25.json",
+        "validation": "validation/iso30-er25.json"
+      },
+      "sha256": {
+        "source": "aff49dc4b8e23ef9d7e343ae93e36474b2fbaa36d972cc3d5429808459f6da62",
+        "glb": "d962197dce473c5d4a1a6489ad357cc01beda4dd24bf90942eac7f94c965054d",
+        "step": "59f60cbb3869efd5d0850cc19c5b7ae132c8b6ee54abaebf058d061a446a5e76",
+        "svg": "61350faa7c14521ea8ac299f55815f20535edb04bf70886fffa4f3160fff45a1",
+        "front": "c599f4f56936d3963d9f27d5e097f01eb2ed02b492221a1b2d70c1d81b0019e9",
+        "iso": "acf30f17b0bfc48941a910254a0a1380f15823519ad94f65203cf6f2eccc1792",
+        "quad": "d62b7a3a9fa93cb3f60d3e4f27a3b00b637c61385f310d95566c6179209bc33b",
+        "metadata": "a2e3e68ae6b79710267067877929575fc7e34ed33ebbc953354e3408b2cd3ebe",
+        "validation": "24b0a8389a8184382d17110891d339bd08938caca3f5b98df313146eeb1e0a33"
+      }
+    },
+    {
+      "id": "iso30-er32",
+      "family": "iso_collet_chuck",
+      "interface": "ISO30",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso30-er32.sculta",
+        "glb": "exports/glb/iso30-er32.glb",
+        "step": "exports/step/iso30-er32.step",
+        "svg": "exports/blueprints/iso30-er32.svg",
+        "front": "exports/previews/iso30-er32-front.png",
+        "iso": "exports/previews/iso30-er32-iso.png",
+        "quad": "exports/previews/iso30-er32-quad.png",
+        "metadata": "metadata/iso30-er32.json",
+        "validation": "validation/iso30-er32.json"
+      },
+      "sha256": {
+        "source": "7ec62f1d2745c8c7316799bd6a5fb39aac3a3e7c321b44dcbabc822a5da8dcd1",
+        "glb": "6beb892494f437fd294f34626003143658acf545ef43b2bd61ec1ff13e0618a1",
+        "step": "6afc4385e083271c9e3ff75ca0f33b72b122166d3812c3880690eb4feb8fdb50",
+        "svg": "f9a64edb71a0c82fd88fafe112926d01a107c9a4b96cec98975f0f0e821e5653",
+        "front": "2c3f6623a2572c5366400cd63bcd6ea349ec69ccaf05d2c11b0d33daf4526b70",
+        "iso": "b3251d3b7f60865acdff2d8ea865fa38f7a8b1a6100ad7a46461e1086788b724",
+        "quad": "c0278a141465a26cde5089badf839934f70687ccfcaf74e9b3e18685776f2b72",
+        "metadata": "230a3b2129ab4b7479e89d17cb3405ccffb0656c2bddd970b666315924ad07f8",
+        "validation": "5c7f10f80c180d5d0484ac05238619f26c2e26e110b660b6c68dfdd0b9b2f39f"
+      }
+    },
+    {
+      "id": "iso30-er40",
+      "family": "iso_collet_chuck",
+      "interface": "ISO30",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/iso30-er40.sculta",
+        "glb": "exports/glb/iso30-er40.glb",
+        "step": "exports/step/iso30-er40.step",
+        "svg": "exports/blueprints/iso30-er40.svg",
+        "front": "exports/previews/iso30-er40-front.png",
+        "iso": "exports/previews/iso30-er40-iso.png",
+        "quad": "exports/previews/iso30-er40-quad.png",
+        "metadata": "metadata/iso30-er40.json",
+        "validation": "validation/iso30-er40.json"
+      },
+      "sha256": {
+        "source": "4a9d4bb64c918966c5d46d8409a5c1bf4eb275cb77ee0130fb701f2d71b57549",
+        "glb": "d536920f2efcadb7becf3f4066b3267471a09ce3631f690faa0cc82f711d4ab9",
+        "step": "2a3cdf74c0fb20cd88c157fe49148d1dc453e11d80a3571925ed188e47ef97ca",
+        "svg": "c4280e2e1499bf49b8aca800e0d66a53f4138f74d133a65c4b0a26ff566a9027",
+        "front": "373cf88f208ab29d517046366546cd9d2218a84b179dd4f31eacbd3059b3cb2f",
+        "iso": "041cbd9fab1e95e9b1ad9057d7cd6701b44e917d69c2915c45c124e9e555ed10",
+        "quad": "bba88665d80b4314c2fd8310e5a780154c214c56e3a38a671077901f70774141",
+        "metadata": "c5b54f5d89724a340f58c883465bf4d58b7c405debf57fc2de722b6be8ec3103",
+        "validation": "9a9ed6e3bb75ccae2ea92ba31eb57853202b82c2b1d6ac3d83bb5ef53ed71c4d"
+      }
+    },
+    {
+      "id": "hsk63f-er32",
+      "family": "hsk_collet_chuck",
+      "interface": "HSK63F",
+      "origin": "gauge_plane",
+      "paths": {
+        "source": "models/hsk63f-er32.sculta",
+        "glb": "exports/glb/hsk63f-er32.glb",
+        "step": "exports/step/hsk63f-er32.step",
+        "svg": "exports/blueprints/hsk63f-er32.svg",
+        "front": "exports/previews/hsk63f-er32-front.png",
+        "iso": "exports/previews/hsk63f-er32-iso.png",
+        "quad": "exports/previews/hsk63f-er32-quad.png",
+        "metadata": "metadata/hsk63f-er32.json",
+        "validation": "validation/hsk63f-er32.json"
+      },
+      "sha256": {
+        "source": "1f5ee203bb63cffb082c4d3f6ee1d5e867b0c4228205276e8e7e2cb4590c7b2f",
+        "glb": "6fcad0c2f9bfe7b110a580ee12cb2fa2015d36c8071b3efbeb2b4ae9f067f5b5",
+        "step": "16beaadd227504b55834b48cea994c28ebf2eb4c2453e20866ba29c9b79e1649",
+        "svg": "bf4c0813ec07c4752b345c403a641774109c3b79e2115d8fe3865aa3fc50c7bb",
+        "front": "403fd8d834cacc0832250cfde1fabbd2d5fca24ad5a832c635aad09a16467bcb",
+        "iso": "18889c004d988456fa0e18410581038115c2d4069314cd52d584c7863cc40fa5",
+        "quad": "08f800171817cebbde64d22d5ecfa8417336416f4f8ccd25cfa9a3215f640a0e",
+        "metadata": "9cd9debb77b60924c0fc52c022b34cd73d43781174ab7ed7cd5faa95ea6a9152",
+        "validation": "74adb016f3afbcfa7f40af5bbb7836fcf4bfb2ff25c7792487578e975b247b0e"
+      }
+    }
+  ]
+}

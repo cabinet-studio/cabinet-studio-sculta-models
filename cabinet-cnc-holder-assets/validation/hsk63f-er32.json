@@ -1,0 +1,114 @@
+{
+  "id": "hsk63f-er32",
+  "triangles": 7356,
+  "bbox_mm": {
+    "z_min": -25,
+    "z_max": 100,
+    "r_max": 31.5
+  },
+  "parts": {
+    "holder_body": {
+      "triangles": 3392,
+      "bbox_mm": {
+        "z_min": -25,
+        "z_max": 63.5,
+        "r_max": 31.5
+      }
+    },
+    "clamping_nut": {
+      "triangles": 1476,
+      "bbox_mm": {
+        "z_min": 44,
+        "z_max": 70,
+        "r_max": 25
+      }
+    },
+    "collet": {
+      "triangles": 2104,
+      "bbox_mm": {
+        "z_min": 28.5,
+        "z_max": 68.5,
+        "r_max": 16.5
+      }
+    },
+    "tool_shank": {
+      "triangles": 384,
+      "bbox_mm": {
+        "z_min": 31.5,
+        "z_max": 100,
+        "r_max": 6
+      }
+    }
+  },
+  "sections": [
+    {
+      "part": "holder_body",
+      "z": -12.5,
+      "expected_outer_r": 18.37975,
+      "measured_outer_r": 18.38,
+      "inner_r": 14.982
+    },
+    {
+      "part": "holder_body",
+      "z": 2,
+      "expected_outer_r": 31.5,
+      "measured_outer_r": 31.5,
+      "inner_r": 17.978
+    },
+    {
+      "part": "collet",
+      "z": 43.5,
+      "expected_outer_r": 14.391887479464128,
+      "measured_outer_r": 14.392,
+      "inner_r": 6.023
+    },
+    {
+      "part": "clamping_nut",
+      "z": 46,
+      "expected_outer_r": 25,
+      "measured_outer_r": 25,
+      "inner_r": 19.826
+    }
+  ],
+  "glb_images": 12,
+  "glb_materials": [
+    "black_oxide_steel",
+    "collet_steel",
+    "brushed_tool_steel",
+    "brushed_tool_steel",
+    "brushed_tool_steel"
+  ],
+  "envelope": [
+    {
+      "start_mm": 0,
+      "end_mm": 4.5,
+      "radius_mm": 31.5
+    },
+    {
+      "start_mm": 4.5,
+      "end_mm": 9.5,
+      "radius_mm": 26.5
+    },
+    {
+      "start_mm": 9.5,
+      "end_mm": 14,
+      "radius_mm": 31.5
+    },
+    {
+      "start_mm": 14,
+      "end_mm": 21,
+      "radius_mm": 26.5
+    },
+    {
+      "start_mm": 21,
+      "end_mm": 44,
+      "radius_mm": 19.5
+    },
+    {
+      "start_mm": 44,
+      "end_mm": 70,
+      "radius_mm": 25
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,197 @@
+{
+  "id": "iso30-er25",
+  "family": "iso_collet_chuck",
+  "interface": "ISO30",
+  "units": "mm",
+  "axis": "+Z",
+  "origin": "gauge_plane",
+  "verified_manufacturer_spec": false,
+  "geometry": {
+    "gauge_length": 50,
+    "flange_diameter": 50,
+    "taper_gauge_diameter": 31.75,
+    "taper_length": 48,
+    "taper_tip_diameter": 17.8,
+    "nut_diameter": 42,
+    "nut_length": 22,
+    "nut_slots": 6,
+    "nose_diameter": 31,
+    "collet_series": "ER25",
+    "collet_diameter": 26,
+    "collet_length": 34.5,
+    "clamp_range_mm": [
+      1,
+      16
+    ],
+    "nut_thread": "M32x1.5",
+    "pull_stud_thread": "M12x1.75",
+    "wrench_flats": null,
+    "installed_tool_diameter_mm": 12,
+    "tool_stickout_mm": 30,
+    "internal_bore_diameter_mm": 14,
+    "nut_type": "slotted",
+    "pull_stud_profile": {
+      "head_diameter": 12.6,
+      "neck_diameter": 11,
+      "shoulder_diameter": 13,
+      "installed_projection_mm": 16.5
+    }
+  },
+  "material": {
+    "body": "brushed_tool_steel",
+    "nut": "black_oxide_steel",
+    "collet": "collet_steel",
+    "tool": "brushed_tool_steel",
+    "stud": "brushed_tool_steel"
+  },
+  "sources": [
+    {
+      "title": "Klein (sistemiklein) 2026 catalog, ISO30 collet chucks T118.798.R (A 50, nut D 42, flange D1 50, ER25)",
+      "url": "https://www.sistemiklein.com/img/cms/Catalogo_7_26_ING_B.pdf"
+    },
+    {
+      "title": "MariTool ISO30 ER32-60 manufacturer STEP/drawing profile measured for shared ISO30 body stations (taper D31.75 at gauge, 48mm, flange D50)",
+      "url": "https://www.maritool.com/Mill-Tool-Holders-ISO-ISO30-Tool-Holders-ISO30-Collet-Chucks/c23_54_292_293/p111/ISO30-ER32-60-COLLET-CHUCK-TOOL-HOLDER/product_info.html"
+    },
+    {
+      "title": "ISO 15488 ER collet/nut data via calibr.pro ER size chart (ER25 collet D26 L34.5, nut M32x1.5)",
+      "url": "https://calibr.pro/tables/er-collet-size-chart/"
+    }
+  ],
+  "schema_version": 1,
+  "profile": {
+    "body_outer_rz": [
+      [
+        8.9,
+        -48
+      ],
+      [
+        15.875,
+        0
+      ],
+      [
+        15.875,
+        2.9
+      ],
+      [
+        24.5,
+        3.2
+      ],
+      [
+        25,
+        3.7
+      ],
+      [
+        25,
+        7.8
+      ],
+      [
+        24.5,
+        8.3
+      ],
+      [
+        22.1,
+        9.3
+      ],
+      [
+        22.1,
+        12.9
+      ],
+      [
+        25,
+        14
+      ],
+      [
+        25,
+        18.5
+      ],
+      [
+        24.5,
+        19.05
+      ],
+      [
+        15.5,
+        19.6
+      ],
+      [
+        15.5,
+        43.5
+      ]
+    ],
+    "nut_outer_rz": [
+      [
+        0,
+        28
+      ],
+      [
+        21,
+        28
+      ],
+      [
+        21,
+        46.04
+      ],
+      [
+        16.6,
+        50
+      ],
+      [
+        0,
+        50
+      ]
+    ],
+    "nut_start_mm": 28
+  },
+  "envelope": [
+    {
+      "start_mm": 0,
+      "end_mm": 2.9,
+      "radius_mm": 15.9
+    },
+    {
+      "start_mm": 2.9,
+      "end_mm": 3.2,
+      "radius_mm": 24.5
+    },
+    {
+      "start_mm": 3.2,
+      "end_mm": 8.3,
+      "radius_mm": 25
+    },
+    {
+      "start_mm": 8.3,
+      "end_mm": 9.3,
+      "radius_mm": 24.5
+    },
+    {
+      "start_mm": 9.3,
+      "end_mm": 12.9,
+      "radius_mm": 22.1
+    },
+    {
+      "start_mm": 12.9,
+      "end_mm": 19.05,
+      "radius_mm": 25
+    },
+    {
+      "start_mm": 19.05,
+      "end_mm": 19.6,
+      "radius_mm": 24.5
+    },
+    {
+      "start_mm": 19.6,
+      "end_mm": 28,
+      "radius_mm": 15.5
+    },
+    {
+      "start_mm": 28,
+      "end_mm": 50,
+      "radius_mm": 21
+    }
+  ],
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Profile stations are measured from manufacturer STEP files where cited; published headline dimensions govern. Modelled variants (slotted nut on ISO20 body) are illustrative presets, not a manufacturer specification.",
+    "measurement": "Envelope sections are from the gauge plane (z=0) for consumption by holder definitions; nothing is baked into the runtime asset."
+  }
+}
