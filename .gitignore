@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Node (scripts run via npx/node --test; no local installs expected)
+node_modules/
+
+# Python / Blender preview intermediates (cabinet-cnc-tool-assets/scripts/preview.py)
+__pycache__/
+*.py[cod]
+.right-tmp.png
+.tip-tmp.png
+*-neutral.png
