@@ -1,0 +1,179 @@
+{
+  "id": "cylinder-boring-bit",
+  "family": "cylinder_boring_bit",
+  "units": "mm",
+  "geometry": {
+    "cutting_diameter": 20,
+    "cutting_head_height": 10,
+    "cutting_length": 10,
+    "insert_count": 2,
+    "overall_length": 60,
+    "rake_angle": 10,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "scoring_spur_height": 1,
+    "shank_diameter": 10,
+    "spur_height": 2,
+    "tip_diameter": 2.5,
+    "cutting_head_diameter": 20
+  },
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel",
+    "insert": "tungsten_carbide"
+  },
+  "origin": "tool_tip",
+  "axis": "+Z",
+  "verified_manufacturer_spec": false,
+  "schema_version": 3,
+  "drawing_revision": "03",
+  "source_status": "generic_reference",
+  "engineering": {
+    "cutting_diameter_mm": 20,
+    "overall_length_mm": 60,
+    "cutting_length_mm": 10,
+    "shank_diameter_mm": 10,
+    "shank_length_mm": 50,
+    "insert_count": 2,
+    "rotation_viewed_from_shank_end": "clockwise",
+    "cutting_head_height_mm": 10,
+    "spur_height_mm": 2,
+    "scoring_spur_height_mm": 1,
+    "tip_diameter_mm": 2.5
+  },
+  "mounting": {
+    "kind": "cylindrical_shank",
+    "shank_diameter_mm": 10,
+    "shank_length_mm": 50,
+    "machine_compatibility": "not_verified"
+  },
+  "capabilities": {
+    "plunge": "not_verified",
+    "ramp": "not_verified",
+    "center_cutting": "not_verified"
+  },
+  "envelopes": {
+    "cutting": {
+      "kind": "radial_bands",
+      "bands": [
+        {
+          "z_range_mm": [
+            1,
+            2
+          ],
+          "inner_radius_mm": 2,
+          "outer_radius_mm": 10,
+          "role": "scoring_spur"
+        },
+        {
+          "z_range_mm": [
+            2,
+            2
+          ],
+          "inner_radius_mm": 2.25,
+          "outer_radius_mm": 10,
+          "role": "bottom_lips"
+        }
+      ],
+      "center_profile": [
+        {
+          "kind": "line",
+          "z0_mm": 0,
+          "z1_mm": 2,
+          "r0_mm": 0,
+          "r1_mm": 2.25
+        }
+      ],
+      "z_range_mm": [
+        0,
+        10
+      ]
+    },
+    "collision": [
+      {
+        "role": "head",
+        "z_range_mm": [
+          0,
+          10
+        ],
+        "radius_mm": 10
+      },
+      {
+        "role": "shank",
+        "z_range_mm": [
+          10,
+          60
+        ],
+        "radius_mm": 5
+      }
+    ]
+  },
+  "regions": [
+    {
+      "feature": "tool_body",
+      "source": "part",
+      "part": "tool_body"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "insert_01"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "insert_02"
+    },
+    {
+      "feature": "shank",
+      "source": "engineering",
+      "z_range_mm": [
+        10,
+        60
+      ],
+      "max_radius_mm": 5
+    },
+    {
+      "feature": "scoring_spur",
+      "role": "scoring_spur",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        1,
+        2
+      ],
+      "inner_radius_mm": 2,
+      "outer_radius_mm": 10
+    },
+    {
+      "feature": "cutting_lip",
+      "role": "bottom_lips",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        2,
+        2
+      ],
+      "inner_radius_mm": 2.25,
+      "outer_radius_mm": 10
+    },
+    {
+      "feature": "centre_spur",
+      "source": "centre_profile",
+      "z_range_mm": [
+        0,
+        2
+      ],
+      "max_radius_mm": 2.25
+    }
+  ],
+  "build": {
+    "fluteOffsetDeg": 7.5,
+    "tried": 1
+  },
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Dimensions are generic illustrative presets, not manufacturer specifications.",
+    "measurement": "Measurement overlays consume this metadata dynamically; nothing is baked into the runtime asset."
+  }
+}

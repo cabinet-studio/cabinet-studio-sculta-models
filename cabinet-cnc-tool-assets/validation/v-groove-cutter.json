@@ -1,0 +1,153 @@
+{
+  "id": "v-groove-cutter",
+  "family": "v_groove_cutter",
+  "ok": true,
+  "offsetDeg": 7.5,
+  "tried": 1,
+  "parts": [
+    "tool_body"
+  ],
+  "triangles": 1842,
+  "budget": 10000,
+  "sculta": {
+    "ok": true,
+    "invariants": {
+      "tool_body": {
+        "verts": 923,
+        "edges": 2763,
+        "faces": 1842,
+        "tris": 1842,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2720.2771326821835,
+        "volume": 2720.2771326821835,
+        "surface_area": 1512.3475444447051,
+        "bbox_min": [
+          -5.858240396822765,
+          -6.000000000000001,
+          0
+        ],
+        "bbox_max": [
+          5.858130156739007,
+          6.000000000000001,
+          54.00000000000001
+        ],
+        "size": [
+          11.716370553561772,
+          12.000000000000002,
+          54.00000000000001
+        ],
+        "tags": {
+          "bottom": 117,
+          "cap": 433,
+          "loft": 749,
+          "profile": 161,
+          "side": 256,
+          "top": 126
+        }
+      }
+    },
+    "lint": {
+      "clean": true,
+      "contacts": [],
+      "info": [],
+      "waived": []
+    }
+  },
+  "sections": [
+    {
+      "z": 3,
+      "flutes": 2,
+      "outerRadius": 3,
+      "floorRadius": 1.8209
+    },
+    {
+      "z": 7,
+      "flutes": 2,
+      "outerRadius": 6,
+      "floorRadius": 3.6451
+    }
+  ],
+  "extents": {
+    "min": [
+      -5.8582,
+      -6,
+      0
+    ],
+    "max": [
+      5.8581,
+      6,
+      54
+    ]
+  },
+  "seating": [],
+  "topology": {
+    "tool_body": {
+      "euler": 0,
+      "intended": 0
+    }
+  },
+  "step": {
+    "solids": 1,
+    "shells": 1,
+    "surfaces": {
+      "CYLINDRICAL_SURFACE": 2,
+      "CONICAL_SURFACE": 2,
+      "SPHERICAL_SURFACE": 0,
+      "TOROIDAL_SURFACE": 0,
+      "B_SPLINE_SURFACE": 0,
+      "B_SPLINE_CURVE": 0,
+      "PLANE": 870,
+      "ADVANCED_FACE": 874
+    }
+  },
+  "svg": {
+    "bytes": 51853
+  },
+  "blueprint": {
+    "views": 4,
+    "dimensions": 10
+  },
+  "glb": {
+    "images": [
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "materials": [
+      "tungsten_carbide",
+      "brushed_tool_steel",
+      "dark_flute_surface",
+      "polished_cutting_edge"
+    ],
+    "yMax": 0.05400000140070915,
+    "nodes": [
+      "tool_body"
+    ]
+  },
+  "raw": {
+    "binLength": 71408,
+    "binSha256": "b0d35b1ca93077657ba5163ada4a8b8d02afbaab85c51159709cc1206ec78ee3"
+  },
+  "visual": {
+    "reviewed": false,
+    "reviewRef": "validation/visual-review.json"
+  }
+}

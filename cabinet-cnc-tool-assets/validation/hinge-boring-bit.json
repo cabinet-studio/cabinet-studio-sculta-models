@@ -1,0 +1,290 @@
+{
+  "id": "hinge-boring-bit",
+  "family": "hinge_boring_bit",
+  "ok": true,
+  "offsetDeg": 7.5,
+  "tried": 1,
+  "parts": [
+    "tool_body",
+    "insert_01",
+    "insert_02"
+  ],
+  "triangles": 1514,
+  "budget": 30000,
+  "sculta": {
+    "ok": true,
+    "invariants": {
+      "insert_01": {
+        "verts": 34,
+        "edges": 96,
+        "faces": 64,
+        "tris": 64,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 28.20499947927516,
+        "volume": 28.20499947927516,
+        "surface_area": 236.90856607254426,
+        "bbox_min": [
+          2.0000000000000018,
+          -3.4999999999999987,
+          1
+        ],
+        "bbox_max": [
+          17.146428199482248,
+          3.4999999999999996,
+          2.2
+        ],
+        "size": [
+          15.146428199482246,
+          6.999999999999998,
+          1.2000000000000002
+        ],
+        "tags": {
+          "back": 12,
+          "bottom": 7,
+          "front": 9,
+          "left": 3,
+          "right": 13,
+          "top": 20
+        }
+      },
+      "insert_02": {
+        "verts": 38,
+        "edges": 108,
+        "faces": 72,
+        "tris": 72,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 28.20499947927516,
+        "volume": 28.20499947927516,
+        "surface_area": 236.9085660725442,
+        "bbox_min": [
+          -17.146428199482248,
+          -3.499999999999999,
+          1
+        ],
+        "bbox_max": [
+          -2.0000000000000018,
+          3.500000000000001,
+          2.2
+        ],
+        "size": [
+          15.146428199482246,
+          7,
+          1.2000000000000002
+        ],
+        "tags": {
+          "back": 14,
+          "bottom": 9,
+          "front": 9,
+          "left": 3,
+          "right": 15,
+          "top": 22
+        }
+      },
+      "tool_body": {
+        "verts": 691,
+        "edges": 2067,
+        "faces": 1378,
+        "tris": 1378,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 12306.23151717377,
+        "volume": 12306.23151717377,
+        "surface_area": 4701.786872528996,
+        "bbox_min": [
+          -17.5,
+          -17.5,
+          0
+        ],
+        "bbox_max": [
+          17.500000000000007,
+          17.5,
+          70
+        ],
+        "size": [
+          35.00000000000001,
+          35,
+          70
+        ],
+        "tags": {
+          "back": 48,
+          "bottom": 245,
+          "front": 33,
+          "left": 116,
+          "side": 519,
+          "top": 417
+        }
+      }
+    },
+    "lint": {
+      "clean": true,
+      "contacts": [
+        {
+          "a": "insert_01",
+          "b": "tool_body",
+          "kind": "FlushContact",
+          "min_distance": 0
+        },
+        {
+          "a": "insert_02",
+          "b": "tool_body",
+          "kind": "FlushContact",
+          "min_distance": 0
+        }
+      ],
+      "info": [],
+      "waived": []
+    }
+  },
+  "sections": [
+    {
+      "z": 2.1,
+      "flutes": 2,
+      "outerRadius": 17.5,
+      "floorRadius": 1
+    }
+  ],
+  "extents": {
+    "min": [
+      -17.5,
+      -17.5,
+      0
+    ],
+    "max": [
+      17.5,
+      17.5,
+      70
+    ]
+  },
+  "seating": [
+    [
+      "tool_body",
+      "insert_01"
+    ],
+    [
+      "tool_body",
+      "insert_02"
+    ]
+  ],
+  "topology": {
+    "tool_body": {
+      "euler": 0,
+      "intended": 0
+    },
+    "insert_01": {
+      "euler": 0,
+      "intended": 0
+    },
+    "insert_02": {
+      "euler": 0,
+      "intended": 0
+    }
+  },
+  "step": {
+    "solids": 3,
+    "shells": 3,
+    "surfaces": {
+      "CYLINDRICAL_SURFACE": 2,
+      "CONICAL_SURFACE": 2,
+      "SPHERICAL_SURFACE": 0,
+      "TOROIDAL_SURFACE": 0,
+      "B_SPLINE_SURFACE": 0,
+      "B_SPLINE_CURVE": 4,
+      "PLANE": 32,
+      "ADVANCED_FACE": 41
+    }
+  },
+  "svg": {
+    "bytes": 51251
+  },
+  "blueprint": {
+    "views": 4,
+    "dimensions": 11
+  },
+  "glb": {
+    "images": [
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      },
+      {
+        "width": 512,
+        "height": 512
+      }
+    ],
+    "materials": [
+      "tungsten_carbide",
+      "polished_cutting_edge",
+      "aged_amber_carbide",
+      "brushed_tool_steel",
+      "dark_flute_surface"
+    ],
+    "yMax": 0.07000000029802322,
+    "nodes": [
+      "insert_01",
+      "insert_02",
+      "tool_body"
+    ]
+  },
+  "raw": {
+    "binLength": 62980,
+    "binSha256": "08632c783d2718b9222555b84ecd64bec47e01b305ec9afaac65ec7ac550eb6c"
+  },
+  "visual": {
+    "reviewed": false,
+    "reviewRef": "validation/visual-review.json"
+  }
+}

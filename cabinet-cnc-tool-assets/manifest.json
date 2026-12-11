@@ -1,0 +1,530 @@
+{
+  "format_version": 1,
+  "source_units": "mm",
+  "glb_units": "m",
+  "source_axis": "+Z",
+  "glb_axis": "+Y",
+  "source_to_glb": {
+    "scale": 0.001,
+    "axes": [
+      "x",
+      "z",
+      "-y"
+    ]
+  },
+  "assets": [
+    {
+      "id": "compression-spiral-9.5-z3",
+      "family": "compression_spiral",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/compression-spiral-9.5-z3.sculta",
+        "glb": "exports/glb/compression-spiral-9.5-z3.glb",
+        "step": "exports/step/compression-spiral-9.5-z3.step",
+        "svg": "exports/blueprints/compression-spiral-9.5-z3.svg",
+        "front": "exports/previews/compression-spiral-9.5-z3-front.png",
+        "iso": "exports/previews/compression-spiral-9.5-z3-iso.png",
+        "quad": "exports/previews/compression-spiral-9.5-z3-quad.png",
+        "metadata": "metadata/compression-spiral-9.5-z3.json",
+        "validation": "validation/compression-spiral-9.5-z3.json"
+      },
+      "sha256": {
+        "source": "2503399aee14eda11c7a612c1e95c64141ade0e8be6a8b6396fdec25d8b31e77",
+        "glb": "ac1e19f01679bd8ced06a430349cfa87030531eff7ce1c7810b71684bfd834aa",
+        "step": "8faf10a079b8d8880b09aaa91229e422bec34e235e214fc92d95f8c5f4c37163",
+        "svg": "3b7ef722bad9c8b89c4fecbd217645de11e83d40e7454d2a3ed34962c4dc8639",
+        "front": "46d6513dde165e368d3b5f12e6041b62f1f657bf62256295d78c0a5db0ab45ee",
+        "iso": "6ab2961bb95270f7eed896571605031b93de9d45892cfdda2cd79f43dfda01ac",
+        "quad": "120560b0549aa36baf6d80002775b61ff1bc79cf395c8c04f7ce24d6e1faacda",
+        "metadata": "54ef1a06721d217b1e5d7bc075850c1d29592edfffabf731ea39746e3f3c3c17",
+        "validation": "cbb8ab5d81caa98a4a53a5b44d554bfa9aeeac57dea114cdcecbde2742241b4c"
+      }
+    },
+    {
+      "id": "upcut-spiral",
+      "family": "upcut_spiral",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/upcut-spiral.sculta",
+        "glb": "exports/glb/upcut-spiral.glb",
+        "step": "exports/step/upcut-spiral.step",
+        "svg": "exports/blueprints/upcut-spiral.svg",
+        "front": "exports/previews/upcut-spiral-front.png",
+        "iso": "exports/previews/upcut-spiral-iso.png",
+        "quad": "exports/previews/upcut-spiral-quad.png",
+        "metadata": "metadata/upcut-spiral.json",
+        "validation": "validation/upcut-spiral.json"
+      },
+      "sha256": {
+        "source": "9ae9d157b6e950387b0652f26cef068e4aaf0e08070a8717ecc9410c009f0a12",
+        "glb": "e173bbace629898cf6c83796d2c2ea6bc187e5269bf0e3594c5021940bf5b280",
+        "step": "e7138674d928226de207f2d89f31e43e06122a492e946e56de0a6b713c4cf083",
+        "svg": "39b2b83f5d27dd0b05c841a8b38bd34f986cc4e27fd369beb4528a016aedaaec",
+        "front": "7712a2261aa8dfb06052e2a0bc4c460e24d7ea2e57af92a1effe4fcfbf586ae9",
+        "iso": "466927b8f455c53ce5c31e0e507caf7082e6b101243a814a5b6f388888dfa2a8",
+        "quad": "b212b2a93a85546205afe6faab09996b67d99284c73844318b182b2cd8b3dffd",
+        "metadata": "05a29f91627589e797b0b8d4a2ae1476dd165e8a77b0db9346029a03129cea78",
+        "validation": "635ca44b7aeab4aba2248b9ef5f6afb76887a156c4dc2f6b84a68c86b3ba81da"
+      }
+    },
+    {
+      "id": "downcut-spiral",
+      "family": "downcut_spiral",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/downcut-spiral.sculta",
+        "glb": "exports/glb/downcut-spiral.glb",
+        "step": "exports/step/downcut-spiral.step",
+        "svg": "exports/blueprints/downcut-spiral.svg",
+        "front": "exports/previews/downcut-spiral-front.png",
+        "iso": "exports/previews/downcut-spiral-iso.png",
+        "quad": "exports/previews/downcut-spiral-quad.png",
+        "metadata": "metadata/downcut-spiral.json",
+        "validation": "validation/downcut-spiral.json"
+      },
+      "sha256": {
+        "source": "41a58729a57756e14bf0abf4c07920b4e892c916047fc003b7c43b1bb672390f",
+        "glb": "08c5b4b826c16c1ccfc57644d0669a8e26e2f1043d1023b1e708b86ee48c785e",
+        "step": "10fa608e15ecabe366e245e78af2e78586fe89c5aed4cee65169a0bb2b821121",
+        "svg": "18398b13abd398800c167b05af8811bce3d4e268750f798206a809dbd7264a62",
+        "front": "95f8107dcb88d84ab4711865e5165699ae78b3383d2cd667dcd55f93133090cb",
+        "iso": "99fc6b1a005f1bf1697892b365b7bf4d2901e9a13ab1ed2adb6f7b52dc5b9091",
+        "quad": "67633ff2d965ac1d02930fd40b7b3e15aed5281ce3d7a7927e232e4e5f55cad8",
+        "metadata": "68572c8f7fdf0f517293ee5061bbcf16b82134ff3aa9f7f572f2e005fab41536",
+        "validation": "43b2c24d1183c6c05236c73eb46a92a780db51f80e40e459b43c870ade0b3947"
+      }
+    },
+    {
+      "id": "straight-cutter",
+      "family": "straight_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/straight-cutter.sculta",
+        "glb": "exports/glb/straight-cutter.glb",
+        "step": "exports/step/straight-cutter.step",
+        "svg": "exports/blueprints/straight-cutter.svg",
+        "front": "exports/previews/straight-cutter-front.png",
+        "iso": "exports/previews/straight-cutter-iso.png",
+        "quad": "exports/previews/straight-cutter-quad.png",
+        "metadata": "metadata/straight-cutter.json",
+        "validation": "validation/straight-cutter.json"
+      },
+      "sha256": {
+        "source": "cec518ba2c063ce62f2e2d0f03bbab9ac396406e3921324698821919314f83b2",
+        "glb": "1f8c3ef2cf1f850cce1ee4e81aa16e02ea5c63c4b7d96afc04f83ab5f1112600",
+        "step": "5b56f3640b2650b31b0bde26ab98d3be56e9406a1d8f8e481e3a6e45d44c8c63",
+        "svg": "1ec4f10329d9a0b459667a53c333206df4192fcf55c2cadb2fb5b592e52eb8a4",
+        "front": "3616ecffeb6927970f48283138f6bf100fe89782fbf215bf61f74b0a78cd5bd9",
+        "iso": "e1fde3a4357ea107e414a92f084f6ac33d324e2e7f57dfcbee4f7ffa8e86c754",
+        "quad": "2327b5873a0c0199747dc6792d0896d2af05a8a75029a1ddf5bfbcb2e0ba7e57",
+        "metadata": "792df6ad7f4d111895c45f73e14179f0c5622bae77ae449bfcf124120772b329",
+        "validation": "bded5e30e893084b73d991c5608de368e8e088522e20067bf6e093f81f2c9ffc"
+      }
+    },
+    {
+      "id": "blind-hole-drill",
+      "family": "blind_hole_drill",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/blind-hole-drill.sculta",
+        "glb": "exports/glb/blind-hole-drill.glb",
+        "step": "exports/step/blind-hole-drill.step",
+        "svg": "exports/blueprints/blind-hole-drill.svg",
+        "front": "exports/previews/blind-hole-drill-front.png",
+        "iso": "exports/previews/blind-hole-drill-iso.png",
+        "quad": "exports/previews/blind-hole-drill-quad.png",
+        "metadata": "metadata/blind-hole-drill.json",
+        "validation": "validation/blind-hole-drill.json"
+      },
+      "sha256": {
+        "source": "1d38789c27fa165d2426ca3b6ff52cfac3cec692514f249d6b02963cecae5bba",
+        "glb": "e4896eb7a674e79e60b0e8e7fc8863545499fa7ca000374c2ed37bd8700dc897",
+        "step": "09a1b9b0cfecbca241f5f4fa49a322b0a11359bb98ef19a370a8f18f6da7b92f",
+        "svg": "11e75ea49c8c5bcd513c0ca3e35d32e815707bf7618f08cbbde580058c6cd202",
+        "front": "46605f3765349722715cf84b4bd2d21630ddd42f581c33f9e85aa01477a162ea",
+        "iso": "b89442360b7a54882c5949ccc95e5e067744313299ae13e3631bae890d581a93",
+        "quad": "09a81f03b2b79fd563224b6aa47ea251cce7f02e2b38d4c89a5efa23b732363b",
+        "metadata": "75c5bb47b8c3c45f04255812a614f40aff3c3ca3240f7eb56bcf10020e164c14",
+        "validation": "a57f1ba542e612d6e7c2d6a878b37410de8d0a9dbe07d2687617296cc86d91fc"
+      }
+    },
+    {
+      "id": "through-hole-drill",
+      "family": "through_hole_drill",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/through-hole-drill.sculta",
+        "glb": "exports/glb/through-hole-drill.glb",
+        "step": "exports/step/through-hole-drill.step",
+        "svg": "exports/blueprints/through-hole-drill.svg",
+        "front": "exports/previews/through-hole-drill-front.png",
+        "iso": "exports/previews/through-hole-drill-iso.png",
+        "quad": "exports/previews/through-hole-drill-quad.png",
+        "metadata": "metadata/through-hole-drill.json",
+        "validation": "validation/through-hole-drill.json"
+      },
+      "sha256": {
+        "source": "be169796e8941b055be1589b98bc29a37d8f89afd23ab1d86ac07301f6e5dbc9",
+        "glb": "99733ef31e3ebf0a1f8f10157e1a765d2986a254f28214e3115069bd5fec4413",
+        "step": "5a177b0b8b67e834366780770d5f853748ad65c1b23103d2f69bd87f9366be8c",
+        "svg": "f5bee4a38977c319fd57ed160c41f978ee01bacba8589f3a89f7141c26b84645",
+        "front": "574a2c2672c1517f0d33d649bf3d7934a4114387ec34eee936b47afdb862bd91",
+        "iso": "d9c06f531e2a505fe25b2d5e5c8c2b7536be44c14628672164ffa1cfbae9083e",
+        "quad": "badc30f865cb1a652808193a0e4bd98bb4fcc160cbe9e484228c3bfa07311672",
+        "metadata": "522e39322e96994c21af9a0a14a9ddbc13fd24b4a548d9b38d5da419d0af385b",
+        "validation": "c968b4315bfaa691f761546576ef18fd03fdafee1704c8d278be92e649958c55"
+      }
+    },
+    {
+      "id": "hinge-boring-bit",
+      "family": "hinge_boring_bit",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/hinge-boring-bit.sculta",
+        "glb": "exports/glb/hinge-boring-bit.glb",
+        "step": "exports/step/hinge-boring-bit.step",
+        "svg": "exports/blueprints/hinge-boring-bit.svg",
+        "front": "exports/previews/hinge-boring-bit-front.png",
+        "iso": "exports/previews/hinge-boring-bit-iso.png",
+        "quad": "exports/previews/hinge-boring-bit-quad.png",
+        "metadata": "metadata/hinge-boring-bit.json",
+        "validation": "validation/hinge-boring-bit.json"
+      },
+      "sha256": {
+        "source": "002d241848aefd62c22b6e5f5d7a85e358b544521f859cf61993f77fe83a1d72",
+        "glb": "36e0621b763a0554ed7018ec9293865d5dee86ad5015c293ceb80d4ef36a41eb",
+        "step": "dcbe81b164729ea04d4e2a07dd8eb620fe899dee23500afd7fbadb5733c478a5",
+        "svg": "98ea525685eb0be15c161465cc1fb9a27c1de9d59d31ecbae0baa011dad0068c",
+        "front": "dacaa4cf2ca03b0f2d905e5602bbcd5dd8bb5cb1a8504019dbdeb55d69863a80",
+        "iso": "f1adba0d73f7e3a5d64d99fa50a9ec8fed21723aee73ee45023be252dd42f76f",
+        "quad": "0855fb4d6ee1c8333740155864a28265824a8309fc3fcb44ab2c93465953a24f",
+        "metadata": "3f9c502de4b2d464e7ef2530fbd53303e9bd70d82f7fe6884c819021365c6f24",
+        "validation": "26e3ff82704f33c1b71272e0a13e240ecb3f2ba82a0339ec3fe6af31f154434b"
+      }
+    },
+    {
+      "id": "pcd-diamond-cutter",
+      "family": "pcd_diamond_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/pcd-diamond-cutter.sculta",
+        "glb": "exports/glb/pcd-diamond-cutter.glb",
+        "step": "exports/step/pcd-diamond-cutter.step",
+        "svg": "exports/blueprints/pcd-diamond-cutter.svg",
+        "front": "exports/previews/pcd-diamond-cutter-front.png",
+        "iso": "exports/previews/pcd-diamond-cutter-iso.png",
+        "quad": "exports/previews/pcd-diamond-cutter-quad.png",
+        "metadata": "metadata/pcd-diamond-cutter.json",
+        "validation": "validation/pcd-diamond-cutter.json"
+      },
+      "sha256": {
+        "source": "cdf1e67fff38da8fc11e2ece26742dc17aa287ddbb10c7a297a235fcdd4db646",
+        "glb": "f0c08846505184d5fbc522a3bc37e5603777bd1bce01a6497b5baca310b9a5c4",
+        "step": "be5c5a0c49a6c3fe7b27054b1d52da95ecb571004c2dbdf2f2e5543dc7a1ac9b",
+        "svg": "59f4134aad4d72a04354b91bc88c5b4740a24b1d3858c9c6e9b692f3cbadfbe8",
+        "front": "af47385ff1c2a09addb6580b5f315ac75b545cba0cf1a067e36dd52996756524",
+        "iso": "8cf1f6bb0667525fb4e337a0461d5956290e155b15f9ad1b408a259004713daa",
+        "quad": "ecde835a47924455883b7c6dc8318f49808f99a2f3f8fbe13ca8a06a937ea21d",
+        "metadata": "f976f9549c9a500cff9c28ac5728529081b33ae82a43f5e38b55d8f4328b7200",
+        "validation": "75d0f7f6a9a6aa7ed57d26dbed70a81001993ffdea7e8068b4ef1d2fccefd326"
+      }
+    },
+    {
+      "id": "cylinder-boring-bit",
+      "family": "cylinder_boring_bit",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/cylinder-boring-bit.sculta",
+        "glb": "exports/glb/cylinder-boring-bit.glb",
+        "step": "exports/step/cylinder-boring-bit.step",
+        "svg": "exports/blueprints/cylinder-boring-bit.svg",
+        "front": "exports/previews/cylinder-boring-bit-front.png",
+        "iso": "exports/previews/cylinder-boring-bit-iso.png",
+        "quad": "exports/previews/cylinder-boring-bit-quad.png",
+        "metadata": "metadata/cylinder-boring-bit.json",
+        "validation": "validation/cylinder-boring-bit.json"
+      },
+      "sha256": {
+        "source": "44352fd33d17688becc8cb5b6465d3a87f8c191e70075ad21821c225f09eb079",
+        "glb": "a5f21b969e0a921aa557fbb8fe878ba854b645d6e871dccca845ec38c6cf7300",
+        "step": "2b2179029d0346bc1d08179b13a3703f8150e6afae44b58c98aa117e8ab71b90",
+        "svg": "72df40d083d176b9d14c16fb5d28be4ac2e307ec74d3e083b46830d81a021680",
+        "front": "386bf38bbf0a27854a77d22d401928250a3a66187109147f1a9c8244f2e9d218",
+        "iso": "53e7da63021b9c7aaa1a5e5f0943f33977f21acb4606833179f12a7ce7d9f16b",
+        "quad": "c6fbb60dfa9669c54fece852e9d4220ad5d7deb1df962b5bb05a09655f68deec",
+        "metadata": "512a74f30a9c3142c682dfd45885bb941db20b20b8858f781bd4a3b57d2fecf2",
+        "validation": "a99729835a87574f08ddab2aa6be1b01fa7a7090df26c15b05b677df4e1cdf39"
+      }
+    },
+    {
+      "id": "countersink-cutter",
+      "family": "countersink_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/countersink-cutter.sculta",
+        "glb": "exports/glb/countersink-cutter.glb",
+        "step": "exports/step/countersink-cutter.step",
+        "svg": "exports/blueprints/countersink-cutter.svg",
+        "front": "exports/previews/countersink-cutter-front.png",
+        "iso": "exports/previews/countersink-cutter-iso.png",
+        "quad": "exports/previews/countersink-cutter-quad.png",
+        "metadata": "metadata/countersink-cutter.json",
+        "validation": "validation/countersink-cutter.json"
+      },
+      "sha256": {
+        "source": "9904206805216ffa09687b55ef66c191a0eded98b683b05889fdb5cc7590b53d",
+        "glb": "bca3e7eb7348a9d8b39884b6cab28cae644487657e31344d4ba27a80d0c81168",
+        "step": "b7ea046f74658faa1466adf158c1df34a003f60ff321941924634142969bb169",
+        "svg": "e2b169c45f7ca2d51b654675cd6a0ceff2d98849c8788393fd473205a739100a",
+        "front": "6c8882558933934855b6cde340ad92b6911ec93f9bc736841a2e49bd5a74d98b",
+        "iso": "2058458230e5fd96e7d9d78f15187d2b1cd9f4263a8b76b7369f6cb300c9c67b",
+        "quad": "03140398992c3cb5ed6d47886dc3ce636937f0b69b7b62885c43a2b3c0e8d59d",
+        "metadata": "e49d7d56ea046155a2abe749757e54e1ef806adade0ce62c283502fd42a8a1d2",
+        "validation": "77a44d2ccc61e79c87111c7be42a4ef7740d3e21ef81ed8287cc6c5cafd529a8"
+      }
+    },
+    {
+      "id": "v-groove-cutter",
+      "family": "v_groove_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/v-groove-cutter.sculta",
+        "glb": "exports/glb/v-groove-cutter.glb",
+        "step": "exports/step/v-groove-cutter.step",
+        "svg": "exports/blueprints/v-groove-cutter.svg",
+        "front": "exports/previews/v-groove-cutter-front.png",
+        "iso": "exports/previews/v-groove-cutter-iso.png",
+        "quad": "exports/previews/v-groove-cutter-quad.png",
+        "metadata": "metadata/v-groove-cutter.json",
+        "validation": "validation/v-groove-cutter.json"
+      },
+      "sha256": {
+        "source": "58c571cf83a74ae38642f5194e27aae1c5f58410197908b8c8906691f4e92ca4",
+        "glb": "95627fa9fe7d1fc6e5d47827666ec358ffd244f4a94f2b472071076a9884cb5e",
+        "step": "7d031d70fd63358bdc4d72685c7587685e75b38df84dfa5fdb56c3ea522551fd",
+        "svg": "062141db479a3131cb03b48f74d81a820dc63ac0898a8fa6c5efdd02e2752510",
+        "front": "54b814d80de08d97cf1c11a2e8f107658ba11c7abea6cac308bff85a0aed59dc",
+        "iso": "7de908f90a41a40232b33cea06bbd51317db7567b870a5a0a2238e15967d562b",
+        "quad": "38d021a41d758439cfee1b050950d29620160c5ca3439b81ac766549533b857e",
+        "metadata": "65125004f8e244c62c82cb05a60cc8b230314e845c902cea86c68ded3d76fffa",
+        "validation": "326ec4ac6041e2db94672d4f1d0cddd09a1c924e2a327f185e20aaed68022691"
+      }
+    },
+    {
+      "id": "chamfer-cutter",
+      "family": "chamfer_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/chamfer-cutter.sculta",
+        "glb": "exports/glb/chamfer-cutter.glb",
+        "step": "exports/step/chamfer-cutter.step",
+        "svg": "exports/blueprints/chamfer-cutter.svg",
+        "front": "exports/previews/chamfer-cutter-front.png",
+        "iso": "exports/previews/chamfer-cutter-iso.png",
+        "quad": "exports/previews/chamfer-cutter-quad.png",
+        "metadata": "metadata/chamfer-cutter.json",
+        "validation": "validation/chamfer-cutter.json"
+      },
+      "sha256": {
+        "source": "842695fc7d11a8f9a7f19df1b2df92f4f8fd678688d2f7f9931486769d2d332a",
+        "glb": "e2e8a56e5986865f43886a722ed022065e3693a58abce1413c7ee7677e1deebb",
+        "step": "b0bfb332681883d17142f599ef48e30e562b2be3e7a62095729add18c81b18e1",
+        "svg": "6a3770c493c853d94b2c2e1ac1c573415beb632340d7a56443cf0ce92664dc25",
+        "front": "71e25b75aaa3898b2eac3cac07a27847fa02ccee57a91ce5b4abcd585d71d0d7",
+        "iso": "2595e567484036bcddd3700ca84b74926e835de454913dce28e42e5a825f4048",
+        "quad": "09b121d4823e00ff2c29887f6fc5aeca6e96d2273287a13fb611b8f16ebac38f",
+        "metadata": "e6bf0ad7b5ce23daff772cf5a8268b333e1775f6ef4d72990d44dfdc4e77b003",
+        "validation": "e2f76bc253c0b60192842cc359eef481a412a40cdc8ef8bee8117abab3f853a8"
+      }
+    },
+    {
+      "id": "surfacing-cutter",
+      "family": "surfacing_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/surfacing-cutter.sculta",
+        "glb": "exports/glb/surfacing-cutter.glb",
+        "step": "exports/step/surfacing-cutter.step",
+        "svg": "exports/blueprints/surfacing-cutter.svg",
+        "front": "exports/previews/surfacing-cutter-front.png",
+        "iso": "exports/previews/surfacing-cutter-iso.png",
+        "quad": "exports/previews/surfacing-cutter-quad.png",
+        "metadata": "metadata/surfacing-cutter.json",
+        "validation": "validation/surfacing-cutter.json"
+      },
+      "sha256": {
+        "source": "e1f5749541b60b61245fce9027a3b993bd98600f9e2b4dd8766e3d77d0cfe4a4",
+        "glb": "866143ea3a18446d54256609503a40d2264887886b6f426c2d326336421d2e9b",
+        "step": "69b6060aa2fd1f041b12d8c67238cdb7a079d26ded7693c78922840004993471",
+        "svg": "83b8d96132c69d3043f8ca603c326c4afd1d157c997426c33cc05cbef1947d07",
+        "front": "e54426115b45a6e7ce675bfd43b1f5f3d80cf2fbb3988ce02c2d8bb6fe6b0b6b",
+        "iso": "8b5b81cae528a82d8981def1a031d0e71ec4c06cec6f3ea04d008d4e420e0745",
+        "quad": "5361fa8d1a99812e9262dc75c41db8df4d0a70a55c58c87d0206534954264c6e",
+        "metadata": "dea1689f5de7468eb8e04430c690ae436cbec61712526b724fb3fdf93ea179e4",
+        "validation": "f8e8089e147caf8fc680867f8963aa0bf511943a58080c65c3a268c0a0e049dd"
+      }
+    },
+    {
+      "id": "ball-nose-cutter",
+      "family": "ball_nose_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/ball-nose-cutter.sculta",
+        "glb": "exports/glb/ball-nose-cutter.glb",
+        "step": "exports/step/ball-nose-cutter.step",
+        "svg": "exports/blueprints/ball-nose-cutter.svg",
+        "front": "exports/previews/ball-nose-cutter-front.png",
+        "iso": "exports/previews/ball-nose-cutter-iso.png",
+        "quad": "exports/previews/ball-nose-cutter-quad.png",
+        "metadata": "metadata/ball-nose-cutter.json",
+        "validation": "validation/ball-nose-cutter.json"
+      },
+      "sha256": {
+        "source": "2e2ea188646916e23c30c146c33cdc65937479ec0ddf1e163874817e3887674a",
+        "glb": "5ca314fa0fa3599f407aab97f5a0b5eb8e772f8e7d6ef974ea3d025f72dabf56",
+        "step": "50bc66901b5245c8bad1da77a528f328f286204637291abff759fe1d9921d550",
+        "svg": "3dcc4ec9f4a4bfc3e5c07c53c27c7488d0600ae1ccc18843ac7d31454344d505",
+        "front": "7b1ca7e75564fa35ca4d5e2d591a4557c97d621cb2573e8e253e34ccf5618c59",
+        "iso": "c9f4599b70aafe495ade4b499c47dc01ba95d150d6f1640e8d5ab92e526696cb",
+        "quad": "0115ef87549417579fe8ea63ca6d52c7cfb3df1dc48a038d679eec745eb22bc9",
+        "metadata": "f947a2ed7764617f8dfbf28d890e3333c80db583af9dcf1ba036460b80346ae4",
+        "validation": "0ad133dd830a106be0536362f316d85f576ec35c0e1cc983738d0e2167723803"
+      }
+    },
+    {
+      "id": "roundover-cutter",
+      "family": "roundover_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/roundover-cutter.sculta",
+        "glb": "exports/glb/roundover-cutter.glb",
+        "step": "exports/step/roundover-cutter.step",
+        "svg": "exports/blueprints/roundover-cutter.svg",
+        "front": "exports/previews/roundover-cutter-front.png",
+        "iso": "exports/previews/roundover-cutter-iso.png",
+        "quad": "exports/previews/roundover-cutter-quad.png",
+        "metadata": "metadata/roundover-cutter.json",
+        "validation": "validation/roundover-cutter.json"
+      },
+      "sha256": {
+        "source": "45d178f563541ea1ddf2d806aef26c2408905f0b958cea163a9a52b0328cfe48",
+        "glb": "f06c843ca7f3a3bcd96707f6e2b69b9d30f3414ce679012ea35122da1bc17df0",
+        "step": "9236b1a8c04ee90567884cd17c945e74035edefaec7ac38a8af59c70c96eb510",
+        "svg": "70e2af1d5d0334ef40407f017cef3b4049604a64eb34c6e1f4c659cd27954064",
+        "front": "6840d93206cdcd18a1fd2af1452f7de3e2338b7722252c4449cbc4c65fdbab39",
+        "iso": "b493f5b814946a5eaa13405725e3ad075bac07cda0ac1e5449096aa0df602642",
+        "quad": "921e58ce1092c5f8827635c3b92dd180aed9ab182d8a86fe7fe0601aadf01827",
+        "metadata": "7e046f23ace46cd7fe532871b227408f0f8dea80e46cd71a7bb875742ada72ed",
+        "validation": "79d07bdc57dc53800c57edc38ee4e1c9587ec49f20ce7dc9d70f2d47b4d096bc"
+      }
+    },
+    {
+      "id": "dovetail-cutter",
+      "family": "dovetail_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/dovetail-cutter.sculta",
+        "glb": "exports/glb/dovetail-cutter.glb",
+        "step": "exports/step/dovetail-cutter.step",
+        "svg": "exports/blueprints/dovetail-cutter.svg",
+        "front": "exports/previews/dovetail-cutter-front.png",
+        "iso": "exports/previews/dovetail-cutter-iso.png",
+        "quad": "exports/previews/dovetail-cutter-quad.png",
+        "metadata": "metadata/dovetail-cutter.json",
+        "validation": "validation/dovetail-cutter.json"
+      },
+      "sha256": {
+        "source": "8362bf3b683243bc6d34fa3a8f1d19d8b93b8a3d8790993db404d01764a669ab",
+        "glb": "8e68513d1d37c139d7f0b9eff4156d31783a1172815a45c82f86e33ba103c6d0",
+        "step": "e4010b1afda5329bda5e75381636535fee3505b77d94ef89558c99304bba7ed5",
+        "svg": "076413ca3b4f8118b60c2e444a1fc46590d0164db9d9891426272fbbf25b8daf",
+        "front": "f534d9dcf28491b418cb05f335577a3efbe79beebdc3b34d0325d142a3e21647",
+        "iso": "7a0cef065b9a90cee342ae7e136b58a2cb786ac09b3995510f78ef42140fe1f8",
+        "quad": "bd49dbb1c59ac7414f2219fe13c46e1e9e664b2a2eb5ec435d4034ef20422f99",
+        "metadata": "ae6bfce817609763868b6bea41f9409aae6659bd62ca0482e9afb7b2845165ca",
+        "validation": "2e39d6aea5ebd0cfa2305a6f8cca86f75717eb678aaf0402348659eebd9391d4"
+      }
+    },
+    {
+      "id": "t-slot-cutter",
+      "family": "t_slot_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/t-slot-cutter.sculta",
+        "glb": "exports/glb/t-slot-cutter.glb",
+        "step": "exports/step/t-slot-cutter.step",
+        "svg": "exports/blueprints/t-slot-cutter.svg",
+        "front": "exports/previews/t-slot-cutter-front.png",
+        "iso": "exports/previews/t-slot-cutter-iso.png",
+        "quad": "exports/previews/t-slot-cutter-quad.png",
+        "metadata": "metadata/t-slot-cutter.json",
+        "validation": "validation/t-slot-cutter.json"
+      },
+      "sha256": {
+        "source": "1f38924a45ac3baf05f085bb2b3ccb23a0e913fa5b87e5e3c2623095c58110c2",
+        "glb": "4ce98a151afbae09e40fed0ff456cbd4216d7ef12f6bc573e5bffa7eeb773ec7",
+        "step": "040cdfafa1a8ef1121e02c3f51ff3725e71e21717cf89d266ce27206cdeb21da",
+        "svg": "b068b693d4b6c81e1d5f13d19eda487d2566991045a76579ca9a9773b69e95bb",
+        "front": "6dddfc5d3841cdbffea46a3fa845fc49a9e48f10c555f1396efb072abd9ea7a4",
+        "iso": "c5bcb1cb7cf46890439c4d411d661cc358b2feb599620d26db559caf0f0996a9",
+        "quad": "e57f70ed7d799c265a437bdf5c3bf68cc03987fbd9f6d953104ded54b5d256dd",
+        "metadata": "7ee4ed45383848f9c0e7ea4a6dcc52da8d0928eab8c892acf765412e50c43a51",
+        "validation": "139bf198e8db99af4ba0a73379467e4f7b7a5ce2c099beb39c1b2aafabcf2cfc"
+      }
+    },
+    {
+      "id": "finger-pull-cutter",
+      "family": "finger_pull_cutter",
+      "origin": "tool_tip",
+      "paths": {
+        "source": "models/finger-pull-cutter.sculta",
+        "glb": "exports/glb/finger-pull-cutter.glb",
+        "step": "exports/step/finger-pull-cutter.step",
+        "svg": "exports/blueprints/finger-pull-cutter.svg",
+        "front": "exports/previews/finger-pull-cutter-front.png",
+        "iso": "exports/previews/finger-pull-cutter-iso.png",
+        "quad": "exports/previews/finger-pull-cutter-quad.png",
+        "metadata": "metadata/finger-pull-cutter.json",
+        "validation": "validation/finger-pull-cutter.json"
+      },
+      "sha256": {
+        "source": "1f0471a7e96cce3f891c09bdb1821f2bb5883157e06dc51bd80cea0b4d1a5e66",
+        "glb": "68085ea43501f9afa8835d05c14b21fbba53c7db8f7dfe2c946f74660cdb2619",
+        "step": "5b2e4bbded1ea753be0fb5dd2a6be264d57895c78c7d528ab3543a5b32a0e7b1",
+        "svg": "b9abb6733c05574f83ed1459aece2e5f1d4d4c4504113ca654503e8b9a0c6b76",
+        "front": "7d6eb5a7fc1ffc5c0e98be6f44c8a207c214d1b88b6948efde8771a5730a9cb1",
+        "iso": "072a33b2dd694a961ad38433da61dea623f9b1835581d70ab06095d81bd6c753",
+        "quad": "38b9906bd5201b5f286aecb8557090264e4867ee322c155af37d4822dc0cc8a4",
+        "metadata": "f2de7e0621ffe7322e1d1edbb9315744bddf8215d97a7eb8f190425e2e0cc241",
+        "validation": "e464a19c11909a71b444a4ce3c227cb1b5b99703581641d003930dc1e64f6082"
+      }
+    },
+    {
+      "id": "grooving-saw-blade",
+      "family": "grooving_saw_blade",
+      "origin": "mounting_bore_center",
+      "paths": {
+        "source": "models/grooving-saw-blade.sculta",
+        "glb": "exports/glb/grooving-saw-blade.glb",
+        "step": "exports/step/grooving-saw-blade.step",
+        "svg": "exports/blueprints/grooving-saw-blade.svg",
+        "front": "exports/previews/grooving-saw-blade-front.png",
+        "iso": "exports/previews/grooving-saw-blade-iso.png",
+        "quad": "exports/previews/grooving-saw-blade-quad.png",
+        "metadata": "metadata/grooving-saw-blade.json",
+        "validation": "validation/grooving-saw-blade.json"
+      },
+      "sha256": {
+        "source": "ca3e4a325745c3d370a5c1c7a36713d87baf1ea6cc5df9b74201cfa050b013d2",
+        "glb": "8c44fa7bde8bcf59fb6e861f15da3ac45d1b6e6678e10a8552d6de285bc97de9",
+        "step": "3a23d9abf951c36b0ade92b59616180a397baab02f3d05c665f309c942533955",
+        "svg": "d9682b5c8ea59309c2181f20bb5fd4f51c25c2a9f51a5a2a40dade8a459d1d31",
+        "front": "7ad589089e6bf646391c5a08a1c9b8d50fe043f2c1b820d8b1d4746cf7556610",
+        "iso": "fdc46db5b5513ad14348209da2dbdc8133af12f017a968f0859f89bde1363440",
+        "quad": "43e0620a7d9fd20b184f0470fb0996a449e571f7c48c5590cc33f25b6ff1c0b0",
+        "metadata": "aada8fe436305e2d04d038aa231c7542cd21873d5e1a096d6269636a757d26cc",
+        "validation": "0771095425dbae42ff17bfb1de6d8e021a255cb5a7f98d59968f7489c86c8cff"
+      }
+    }
+  ]
+}

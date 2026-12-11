@@ -1,0 +1,193 @@
+{
+  "id": "blind-hole-drill",
+  "family": "blind_hole_drill",
+  "units": "mm",
+  "geometry": {
+    "cutting_diameter": 5,
+    "cutting_length": 27,
+    "core_diameter": 3,
+    "flute_count": 2,
+    "helix_angle": 25,
+    "overall_length": 57,
+    "rake_angle": 10,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "scoring_spur_height": 0.7,
+    "shank_diameter": 10,
+    "spur_height": 1.5,
+    "tip_diameter": 1.2,
+    "drive_flat_depth": 0.8,
+    "flute_depth": 1
+  },
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "axis": "+Z",
+  "verified_manufacturer_spec": false,
+  "schema_version": 3,
+  "drawing_revision": "03",
+  "source_status": "generic_reference",
+  "engineering": {
+    "cutting_diameter_mm": 5,
+    "overall_length_mm": 57,
+    "cutting_length_mm": 27,
+    "shank_diameter_mm": 10,
+    "shank_length_mm": 30,
+    "flute_count": 2,
+    "rotation_viewed_from_shank_end": "clockwise",
+    "handedness": "RH",
+    "helix_angle_deg": 25,
+    "spur_height_mm": 1.5,
+    "scoring_spur_height_mm": 0.7,
+    "tip_diameter_mm": 1.2
+  },
+  "mounting": {
+    "kind": "drill_shank",
+    "shank_diameter_mm": 10,
+    "shank_length_mm": 30,
+    "machine_compatibility": "not_verified",
+    "drive_flat_depth_mm": 0.8,
+    "flat_z_start_mm": 46.5
+  },
+  "capabilities": {
+    "plunge": "not_verified",
+    "ramp": "not_verified",
+    "center_cutting": "not_verified"
+  },
+  "envelopes": {
+    "cutting": {
+      "kind": "radial_bands",
+      "bands": [
+        {
+          "z_range_mm": [
+            0.8,
+            1.5
+          ],
+          "inner_radius_mm": 1.78,
+          "outer_radius_mm": 2.5,
+          "role": "scoring_spur"
+        },
+        {
+          "z_range_mm": [
+            1.5,
+            1.5
+          ],
+          "inner_radius_mm": 0.6,
+          "outer_radius_mm": 2.5,
+          "role": "bottom_lips"
+        },
+        {
+          "z_range_mm": [
+            1.5,
+            27
+          ],
+          "inner_radius_mm": 0,
+          "outer_radius_mm": 2.5,
+          "role": "axial_flutes"
+        }
+      ],
+      "center_profile": [
+        {
+          "kind": "line",
+          "z0_mm": 0,
+          "z1_mm": 1.5,
+          "r0_mm": 0,
+          "r1_mm": 0.6
+        }
+      ],
+      "z_range_mm": [
+        0,
+        27
+      ]
+    },
+    "collision": [
+      {
+        "role": "head",
+        "z_range_mm": [
+          0,
+          27
+        ],
+        "radius_mm": 2.5
+      },
+      {
+        "role": "shank",
+        "z_range_mm": [
+          27,
+          57
+        ],
+        "radius_mm": 5
+      }
+    ]
+  },
+  "regions": [
+    {
+      "feature": "tool_body",
+      "source": "part",
+      "part": "tool_body"
+    },
+    {
+      "feature": "shank",
+      "source": "engineering",
+      "z_range_mm": [
+        27,
+        57
+      ],
+      "max_radius_mm": 5
+    },
+    {
+      "feature": "scoring_spur",
+      "role": "scoring_spur",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        0.8,
+        1.5
+      ],
+      "inner_radius_mm": 1.78,
+      "outer_radius_mm": 2.5
+    },
+    {
+      "feature": "cutting_lip",
+      "role": "bottom_lips",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        1.5,
+        1.5
+      ],
+      "inner_radius_mm": 0.6,
+      "outer_radius_mm": 2.5
+    },
+    {
+      "feature": "flute",
+      "role": "axial_flutes",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        1.5,
+        27
+      ],
+      "inner_radius_mm": 0,
+      "outer_radius_mm": 2.5
+    },
+    {
+      "feature": "centre_spur",
+      "source": "centre_profile",
+      "z_range_mm": [
+        0,
+        1.5
+      ],
+      "max_radius_mm": 0.6
+    }
+  ],
+  "build": {
+    "fluteOffsetDeg": 7.5,
+    "tried": 1
+  },
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Dimensions are generic illustrative presets, not manufacturer specifications.",
+    "measurement": "Measurement overlays consume this metadata dynamically; nothing is baked into the runtime asset."
+  }
+}

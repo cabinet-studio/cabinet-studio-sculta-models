@@ -1,0 +1,154 @@
+{
+  "compression-spiral-9.5-z3": {
+    "front_sha256": "46d6513dde165e368d3b5f12e6041b62f1f657bf62256295d78c0a5db0ab45ee",
+    "iso_sha256": "6ab2961bb95270f7eed896571605031b93de9d45892cfdda2cd79f43dfda01ac",
+    "quad_sha256": "120560b0549aa36baf6d80002775b61ff1bc79cf395c8c04f7ce24d6e1faacda",
+    "svg_sha256": "3b7ef722bad9c8b89c4fecbd217645de11e83d40e7454d2a3ed34962c4dc8639",
+    "observations": "Quad: steel, opposed up/down helix bands meeting at the transition, clean flutes.",
+    "blueprint_observations": "REV 03 sheet: end projection; radial section at the band transition Z=10; both iso cells; axial schematic noting the up/down bands and Lu."
+  },
+  "upcut-spiral": {
+    "front_sha256": "7712a2261aa8dfb06052e2a0bc4c460e24d7ea2e57af92a1effe4fcfbf586ae9",
+    "iso_sha256": "466927b8f455c53ce5c31e0e507caf7082e6b101243a814a5b6f388888dfa2a8",
+    "quad_sha256": "b212b2a93a85546205afe6faab09996b67d99284c73844318b182b2cd8b3dffd",
+    "svg_sha256": "39b2b83f5d27dd0b05c841a8b38bd34f986cc4e27fd369beb4528a016aedaaec",
+    "observations": "Quad: steel, up-cut helix, smooth flutes.",
+    "blueprint_observations": "REV 03 sheet: end projection Ø6.35; radial section at Z=10; both iso cells; axial schematic with RH helix note."
+  },
+  "downcut-spiral": {
+    "front_sha256": "95f8107dcb88d84ab4711865e5165699ae78b3383d2cd667dcd55f93133090cb",
+    "iso_sha256": "99fc6b1a005f1bf1697892b365b7bf4d2901e9a13ab1ed2adb6f7b52dc5b9091",
+    "quad_sha256": "67633ff2d965ac1d02930fd40b7b3e15aed5281ce3d7a7927e232e4e5f55cad8",
+    "svg_sha256": "18398b13abd398800c167b05af8811bce3d4e268750f798206a809dbd7264a62",
+    "observations": "Quad: steel, down-cut helix, smooth flutes.",
+    "blueprint_observations": "REV 03 sheet: end projection Ø6.35; radial section at Z=10; both iso cells; axial schematic with RH helix note."
+  },
+  "straight-cutter": {
+    "front_sha256": "3616ecffeb6927970f48283138f6bf100fe89782fbf215bf61f74b0a78cd5bd9",
+    "iso_sha256": "e1fde3a4357ea107e414a92f084f6ac33d324e2e7f57dfcbee4f7ffa8e86c754",
+    "quad_sha256": "2327b5873a0c0199747dc6792d0896d2af05a8a75029a1ddf5bfbcb2e0ba7e57",
+    "svg_sha256": "1ec4f10329d9a0b459667a53c333206df4192fcf55c2cadb2fb5b592e52eb8a4",
+    "observations": "Quad: steel, straight flutes, flat end, even finish.",
+    "blueprint_observations": "REV 03 sheet: end projection Ø6 cutting / Ø12 collision; radial section through the cutting depth; both iso cells; axial schematic with lip-plane datum."
+  },
+  "blind-hole-drill": {
+    "front_sha256": "46605f3765349722715cf84b4bd2d21630ddd42f581c33f9e85aa01477a162ea",
+    "iso_sha256": "b89442360b7a54882c5949ccc95e5e067744313299ae13e3631bae890d581a93",
+    "quad_sha256": "09a81f03b2b79fd563224b6aa47ea251cce7f02e2b38d4c89a5efa23b732363b",
+    "svg_sha256": "11e75ea49c8c5bcd513c0ca3e35d32e815707bf7618f08cbbde580058c6cd202",
+    "observations": "Quad: steel shank, short fluted head, brad-point tip, smooth finish.",
+    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the head at z*; cutting-end and full-shank iso cells; axial schematic with lip-plane datum and h1/h2."
+  },
+  "through-hole-drill": {
+    "front_sha256": "574a2c2672c1517f0d33d649bf3d7934a4114387ec34eee936b47afdb862bd91",
+    "iso_sha256": "d9c06f531e2a505fe25b2d5e5c8c2b7536be44c14628672164ffa1cfbae9083e",
+    "quad_sha256": "badc30f865cb1a652808193a0e4bd98bb4fcc160cbe9e484228c3bfa07311672",
+    "svg_sha256": "f5bee4a38977c319fd57ed160c41f978ee01bacba8589f3a89f7141c26b84645",
+    "observations": "Quad: steel, long flutes, crisp drill point.",
+    "blueprint_observations": "REV 03 sheet: end projection Ø7.5 cutting / Ø9.5 collision; radial section at Z=1.25 for the through plan; both iso cells; axial schematic with h1/h2 from the lip plane."
+  },
+  "hinge-boring-bit": {
+    "front_sha256": "dacaa4cf2ca03b0f2d905e5602bbcd5dd8bb5cb1a8504019dbdeb55d69863a80",
+    "iso_sha256": "f1adba0d73f7e3a5d64d99fa50a9ec8fed21723aee73ee45023be252dd42f76f",
+    "quad_sha256": "0855fb4d6ee1c8333740155864a28265824a8309fc3fcb44ab2c93465953a24f",
+    "svg_sha256": "98ea525685eb0be15c161465cc1fb9a27c1de9d59d31ecbae0baa011dad0068c",
+    "observations": "Quad: steel, hinge head with reduced shank, drill point.",
+    "blueprint_observations": "REV 03 sheet: end projection with Ø35 collision envelope; radial section at z*; head-only x2 iso cell under a hairline envelope; axial schematic with h1/h2 from the lip plane."
+  },
+  "pcd-diamond-cutter": {
+    "front_sha256": "af47385ff1c2a09addb6580b5f315ac75b545cba0cf1a067e36dd52996756524",
+    "iso_sha256": "8cf1f6bb0667525fb4e337a0461d5956290e155b15f9ad1b408a259004713daa",
+    "quad_sha256": "ecde835a47924455883b7c6dc8318f49808f99a2f3f8fbe13ca8a06a937ea21d",
+    "svg_sha256": "59f4134aad4d72a04354b91bc88c5b4740a24b1d3858c9c6e9b692f3cbadfbe8",
+    "observations": "Quad: grey PCD insert ring on a steel body, flat face.",
+    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section at the flat face (z*=1); both iso cells; axial schematic with shallow h1."
+  },
+  "cylinder-boring-bit": {
+    "front_sha256": "386bf38bbf0a27854a77d22d401928250a3a66187109147f1a9c8244f2e9d218",
+    "iso_sha256": "53e7da63021b9c7aaa1a5e5f0943f33977f21acb4606833179f12a7ce7d9f16b",
+    "quad_sha256": "c6fbb60dfa9669c54fece852e9d4220ad5d7deb1df962b5bb05a09655f68deec",
+    "svg_sha256": "72df40d083d176b9d14c16fb5d28be4ac2e307ec74d3e083b46830d81a021680",
+    "observations": "Quad: steel body, amber inserts, fluted cylinder, Ø2.5 tip.",
+    "blueprint_observations": "REV 03 sheet: end projection Ø20 with shank and tip circles; radial section at Z=1.25; both iso cells; axial schematic with the Ø10 shank stub."
+  },
+  "countersink-cutter": {
+    "front_sha256": "6c8882558933934855b6cde340ad92b6911ec93f9bc736841a2e49bd5a74d98b",
+    "iso_sha256": "2058458230e5fd96e7d9d78f15187d2b1cd9f4263a8b76b7369f6cb300c9c67b",
+    "quad_sha256": "03140398992c3cb5ed6d47886dc3ce636937f0b69b7b62885c43a2b3c0e8d59d",
+    "svg_sha256": "e2b169c45f7ca2d51b654675cd6a0ceff2d98849c8788393fd473205a739100a",
+    "observations": "Quad: steel, conical chamfer head, straight shank.",
+    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the cone; both iso cells; axial schematic with the cone angle and h1/h2."
+  },
+  "v-groove-cutter": {
+    "front_sha256": "54b814d80de08d97cf1c11a2e8f107658ba11c7abea6cac308bff85a0aed59dc",
+    "iso_sha256": "7de908f90a41a40232b33cea06bbd51317db7567b870a5a0a2238e15967d562b",
+    "quad_sha256": "38d021a41d758439cfee1b050950d29620160c5ca3439b81ac766549533b857e",
+    "svg_sha256": "062141db479a3131cb03b48f74d81a820dc63ac0898a8fa6c5efdd02e2752510",
+    "observations": "Quad: steel, sharp V-point head.",
+    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section at the V tip (z*=0); both iso cells; axial schematic with the flank angles."
+  },
+  "chamfer-cutter": {
+    "front_sha256": "71e25b75aaa3898b2eac3cac07a27847fa02ccee57a91ce5b4abcd585d71d0d7",
+    "iso_sha256": "2595e567484036bcddd3700ca84b74926e835de454913dce28e42e5a825f4048",
+    "quad_sha256": "09b121d4823e00ff2c29887f6fc5aeca6e96d2273287a13fb611b8f16ebac38f",
+    "svg_sha256": "6a3770c493c853d94b2c2e1ac1c573415beb632340d7a56443cf0ce92664dc25",
+    "observations": "Quad: steel, angled chamfer head, clean edges.",
+    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section at the tip (z*=0); both iso cells; axial schematic with the 45° chamfer."
+  },
+  "surfacing-cutter": {
+    "front_sha256": "e54426115b45a6e7ce675bfd43b1f5f3d80cf2fbb3988ce02c2d8bb6fe6b0b6b",
+    "iso_sha256": "8b5b81cae528a82d8981def1a031d0e71ec4c06cec6f3ea04d008d4e420e0745",
+    "quad_sha256": "5361fa8d1a99812e9262dc75c41db8df4d0a70a55c58c87d0206534954264c6e",
+    "svg_sha256": "83b8d96132c69d3043f8ca603c326c4afd1d157c997426c33cc05cbef1947d07",
+    "observations": "Quad: steel, wide flat disc head.",
+    "blueprint_observations": "REV 03 sheet: end projection with the wide cutting circle; radial section at the face (z*=1); both iso cells; axial schematic with shallow H1."
+  },
+  "ball-nose-cutter": {
+    "front_sha256": "7b1ca7e75564fa35ca4d5e2d591a4557c97d621cb2573e8e253e34ccf5618c59",
+    "iso_sha256": "c9f4599b70aafe495ade4b499c47dc01ba95d150d6f1640e8d5ab92e526696cb",
+    "quad_sha256": "0115ef87549417579fe8ea63ca6d52c7cfb3df1dc48a038d679eec745eb22bc9",
+    "svg_sha256": "3dcc4ec9f4a4bfc3e5c07c53c27c7488d0600ae1ccc18843ac7d31454344d505",
+    "observations": "Quad: steel, hemispherical ball head, smooth.",
+    "blueprint_observations": "REV 03 sheet: end projection with cutting circle; radial section at Z=2 through the ball; both iso cells; axial schematic with H1."
+  },
+  "roundover-cutter": {
+    "front_sha256": "6840d93206cdcd18a1fd2af1452f7de3e2338b7722252c4449cbc4c65fdbab39",
+    "iso_sha256": "b493f5b814946a5eaa13405725e3ad075bac07cda0ac1e5449096aa0df602642",
+    "quad_sha256": "921e58ce1092c5f8827635c3b92dd180aed9ab182d8a86fe7fe0601aadf01827",
+    "svg_sha256": "70e2af1d5d0334ef40407f017cef3b4049604a64eb34c6e1f4c659cd27954064",
+    "observations": "Quad: steel, quarter-round head with back arc.",
+    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the round; both iso cells; axial schematic with h1/h2."
+  },
+  "dovetail-cutter": {
+    "front_sha256": "f534d9dcf28491b418cb05f335577a3efbe79beebdc3b34d0325d142a3e21647",
+    "iso_sha256": "7a0cef065b9a90cee342ae7e136b58a2cb786ac09b3995510f78ef42140fe1f8",
+    "quad_sha256": "bd49dbb1c59ac7414f2219fe13c46e1e9e664b2a2eb5ec435d4034ef20422f99",
+    "svg_sha256": "076413ca3b4f8118b60c2e444a1fc46590d0164db9d9891426272fbbf25b8daf",
+    "observations": "Quad: steel, dovetail head, narrow tip.",
+    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section through the dovetail; both iso cells; axial schematic with the dovetail angle."
+  },
+  "t-slot-cutter": {
+    "front_sha256": "6dddfc5d3841cdbffea46a3fa845fc49a9e48f10c555f1396efb072abd9ea7a4",
+    "iso_sha256": "c5bcb1cb7cf46890439c4d411d661cc358b2feb599620d26db559caf0f0996a9",
+    "quad_sha256": "e57f70ed7d799c265a437bdf5c3bf68cc03987fbd9f6d953104ded54b5d256dd",
+    "svg_sha256": "b068b693d4b6c81e1d5f13d19eda487d2566991045a76579ca9a9773b69e95bb",
+    "observations": "Quad: steel, T-slot head, even finish.",
+    "blueprint_observations": "REV 03 sheet: end projection with the T silhouette; radial section at z*; both iso cells; axial schematic showing the T profile."
+  },
+  "finger-pull-cutter": {
+    "front_sha256": "7d6eb5a7fc1ffc5c0e98be6f44c8a207c214d1b88b6948efde8771a5730a9cb1",
+    "iso_sha256": "072a33b2dd694a961ad38433da61dea623f9b1835581d70ab06095d81bd6c753",
+    "quad_sha256": "38b9906bd5201b5f286aecb8557090264e4867ee322c155af37d4822dc0cc8a4",
+    "svg_sha256": "b9abb6733c05574f83ed1459aece2e5f1d4d4c4504113ca654503e8b9a0c6b76",
+    "observations": "Quad: steel, wide shallow head.",
+    "blueprint_observations": "REV 03 sheet: end projection with the wide cutting circle; radial section at z*; both iso cells; axial schematic with shallow H1."
+  },
+  "grooving-saw-blade": {
+    "front_sha256": "7ad589089e6bf646391c5a08a1c9b8d50fe043f2c1b820d8b1d4746cf7556610",
+    "iso_sha256": "fdc46db5b5513ad14348209da2dbdc8133af12f017a968f0859f89bde1363440",
+    "quad_sha256": "43e0620a7d9fd20b184f0470fb0996a449e571f7c48c5590cc33f25b6ff1c0b0",
+    "svg_sha256": "d9682b5c8ea59309c2181f20bb5fd4f51c25c2a9f51a5a2a40dade8a459d1d31",
+    "observations": "Quad: steel disc with teeth.",
+    "blueprint_observations": "REV 03 sheet: end projection of the disc with cutting circle; radial section at the saw point (z*=0); both iso cells; axial schematic with the disc thickness."
+  }
+}

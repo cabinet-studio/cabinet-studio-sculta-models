@@ -1,0 +1,122 @@
+{
+  "id": "roundover-cutter",
+  "family": "roundover_cutter",
+  "units": "mm",
+  "geometry": {
+    "cutting_diameter": 24,
+    "cutting_length": 12,
+    "flute_count": 2,
+    "overall_length": 58,
+    "profile_radius": 6,
+    "rake_angle": 8,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 8,
+    "tip_diameter": 12
+  },
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "axis": "+Z",
+  "verified_manufacturer_spec": false,
+  "schema_version": 3,
+  "drawing_revision": "03",
+  "source_status": "generic_reference",
+  "engineering": {
+    "cutting_diameter_mm": 24,
+    "overall_length_mm": 58,
+    "cutting_length_mm": 12,
+    "shank_diameter_mm": 8,
+    "shank_length_mm": 46,
+    "flute_count": 2,
+    "rotation_viewed_from_shank_end": "clockwise",
+    "profile_radius_mm": 6,
+    "tip_diameter_mm": 12,
+    "land_joint": "intentional_corner"
+  },
+  "mounting": {
+    "kind": "cylindrical_shank",
+    "shank_diameter_mm": 8,
+    "shank_length_mm": 46,
+    "machine_compatibility": "not_verified"
+  },
+  "capabilities": {
+    "plunge": "not_verified",
+    "ramp": "not_verified",
+    "center_cutting": "not_verified"
+  },
+  "envelopes": {
+    "cutting": {
+      "kind": "revolved_profile",
+      "profile": [
+        {
+          "kind": "arc",
+          "z0_mm": 0,
+          "z1_mm": 6,
+          "center_z_mm": 0,
+          "center_r_mm": 12,
+          "radius_mm": 6,
+          "branch": "inner"
+        },
+        {
+          "kind": "line",
+          "z0_mm": 6,
+          "z1_mm": 12,
+          "r0_mm": 12,
+          "r1_mm": 12
+        }
+      ],
+      "z_range_mm": [
+        0,
+        12
+      ]
+    },
+    "collision": [
+      {
+        "role": "head",
+        "z_range_mm": [
+          0,
+          12
+        ],
+        "radius_mm": 12
+      },
+      {
+        "role": "shank",
+        "z_range_mm": [
+          12,
+          58
+        ],
+        "radius_mm": 4
+      }
+    ]
+  },
+  "regions": [
+    {
+      "feature": "tool_body",
+      "source": "part",
+      "part": "tool_body"
+    },
+    {
+      "feature": "shank",
+      "source": "engineering",
+      "z_range_mm": [
+        12,
+        58
+      ],
+      "max_radius_mm": 4
+    }
+  ],
+  "build": {
+    "fluteOffsetDeg": 58.5,
+    "tried": 4
+  },
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Dimensions are generic illustrative presets, not manufacturer specifications.",
+    "measurement": "Measurement overlays consume this metadata dynamically; nothing is baked into the runtime asset."
+  }
+}

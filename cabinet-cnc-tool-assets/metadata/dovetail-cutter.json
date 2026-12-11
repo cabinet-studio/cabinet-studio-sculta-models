@@ -1,0 +1,131 @@
+{
+  "id": "dovetail-cutter",
+  "family": "dovetail_cutter",
+  "units": "mm",
+  "geometry": {
+    "cutting_diameter": 14,
+    "cutting_length": 12,
+    "flare_height": 8,
+    "flute_count": 2,
+    "neck_diameter": 8,
+    "neck_length": 4,
+    "overall_length": 55,
+    "rake_angle": 8,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 8
+  },
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "axis": "+Z",
+  "verified_manufacturer_spec": false,
+  "schema_version": 3,
+  "drawing_revision": "03",
+  "source_status": "generic_reference",
+  "engineering": {
+    "cutting_diameter_mm": 14,
+    "overall_length_mm": 55,
+    "cutting_length_mm": 12,
+    "shank_diameter_mm": 8,
+    "shank_length_mm": 43,
+    "neck_diameter_mm": 8,
+    "neck_length_mm": 4,
+    "flute_count": 2,
+    "rotation_viewed_from_shank_end": "clockwise",
+    "flare_height_mm": 8,
+    "angle_to_axis_deg": 20.556045219583464
+  },
+  "mounting": {
+    "kind": "cylindrical_shank",
+    "shank_diameter_mm": 8,
+    "shank_length_mm": 43,
+    "machine_compatibility": "not_verified"
+  },
+  "capabilities": {
+    "plunge": "not_verified",
+    "ramp": "not_verified",
+    "center_cutting": "not_verified",
+    "entry": "open_end_or_precleared_entry_required"
+  },
+  "envelopes": {
+    "cutting": {
+      "kind": "revolved_profile",
+      "profile": [
+        {
+          "kind": "line",
+          "z0_mm": 0,
+          "z1_mm": 8,
+          "r0_mm": 7,
+          "r1_mm": 4
+        },
+        {
+          "kind": "line",
+          "z0_mm": 8,
+          "z1_mm": 12,
+          "r0_mm": 4,
+          "r1_mm": 4
+        }
+      ],
+      "z_range_mm": [
+        0,
+        12
+      ]
+    },
+    "collision": [
+      {
+        "role": "head",
+        "z_range_mm": [
+          0,
+          8
+        ],
+        "radius_mm": 7
+      },
+      {
+        "role": "neck",
+        "z_range_mm": [
+          8,
+          12
+        ],
+        "radius_mm": 4
+      },
+      {
+        "role": "shank",
+        "z_range_mm": [
+          12,
+          55
+        ],
+        "radius_mm": 4
+      }
+    ]
+  },
+  "regions": [
+    {
+      "feature": "tool_body",
+      "source": "part",
+      "part": "tool_body"
+    },
+    {
+      "feature": "shank",
+      "source": "engineering",
+      "z_range_mm": [
+        12,
+        55
+      ],
+      "max_radius_mm": 4
+    }
+  ],
+  "build": {
+    "fluteOffsetDeg": 150,
+    "tried": 12
+  },
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Dimensions are generic illustrative presets, not manufacturer specifications.",
+    "measurement": "Measurement overlays consume this metadata dynamically; nothing is baked into the runtime asset."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "id": "surfacing-cutter",
+  "family": "surfacing_cutter",
+  "units": "mm",
+  "geometry": {
+    "cutting_diameter": 35,
+    "cutting_head_height": 12,
+    "cutting_length": 12,
+    "insert_count": 3,
+    "insert_thickness": 2,
+    "insert_width": 8,
+    "overall_length": 65,
+    "rake_angle": 5,
+    "relief_angle": 8,
+    "rotation": "cw",
+    "screw_diameter": 3,
+    "shank_diameter": 12,
+    "cutting_head_diameter": 35
+  },
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel",
+    "insert": "tungsten_carbide",
+    "screw": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "axis": "+Z",
+  "verified_manufacturer_spec": false,
+  "schema_version": 3,
+  "drawing_revision": "03",
+  "source_status": "generic_reference",
+  "engineering": {
+    "cutting_diameter_mm": 35,
+    "overall_length_mm": 65,
+    "cutting_length_mm": 0,
+    "shank_diameter_mm": 12,
+    "shank_length_mm": 53,
+    "insert_count": 3,
+    "rotation_viewed_from_shank_end": "clockwise",
+    "cutting_head_height_mm": 12,
+    "insert_width_mm": 8,
+    "insert_thickness_mm": 2,
+    "screw_diameter_mm": 3,
+    "sweep_inner_radius_mm": 8.75,
+    "sweep_outer_radius_mm": 17.5
+  },
+  "mounting": {
+    "kind": "cylindrical_shank",
+    "shank_diameter_mm": 12,
+    "shank_length_mm": 53,
+    "machine_compatibility": "not_verified"
+  },
+  "capabilities": {
+    "plunge": "not_verified",
+    "ramp": "not_verified",
+    "center_cutting": "not_verified"
+  },
+  "envelopes": {
+    "cutting": {
+      "kind": "radial_bands",
+      "bands": [
+        {
+          "z_range_mm": [
+            0,
+            0
+          ],
+          "inner_radius_mm": 8.75,
+          "outer_radius_mm": 17.5,
+          "role": "bottom_face"
+        }
+      ],
+      "z_range_mm": [
+        0,
+        0
+      ]
+    },
+    "collision": [
+      {
+        "role": "head",
+        "z_range_mm": [
+          0,
+          12
+        ],
+        "radius_mm": 17.5
+      },
+      {
+        "role": "shank",
+        "z_range_mm": [
+          12,
+          65
+        ],
+        "radius_mm": 6
+      }
+    ]
+  },
+  "regions": [
+    {
+      "feature": "tool_body",
+      "source": "part",
+      "part": "tool_body"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "insert_01"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "screw_01"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "insert_02"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "screw_02"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "insert_03"
+    },
+    {
+      "feature": "carbide_insert",
+      "source": "part",
+      "part": "screw_03"
+    },
+    {
+      "feature": "shank",
+      "source": "engineering",
+      "z_range_mm": [
+        0,
+        65
+      ],
+      "max_radius_mm": 6
+    },
+    {
+      "feature": "cutting_lip",
+      "role": "bottom_face",
+      "source": "cutting_profile",
+      "z_range_mm": [
+        0,
+        0
+      ],
+      "inner_radius_mm": 8.75,
+      "outer_radius_mm": 17.5
+    }
+  ],
+  "build": {
+    "fluteOffsetDeg": 7.5,
+    "tried": 1
+  },
+  "notes": {
+    "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",
+    "illustrative": "Dimensions are generic illustrative presets, not manufacturer specifications.",
+    "measurement": "Measurement overlays consume this metadata dynamically; nothing is baked into the runtime asset."
+  }
+}
