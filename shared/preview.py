@@ -21,6 +21,8 @@ SEED = 7
 
 def parse_args():
     argv = sys.argv
+    if '--' not in argv:
+        raise SystemExit('usage: preview.py <final.glb> <output-prefix> [--neutral-only]')
     i = argv.index('--') + 1
     rest = argv[i:]
     neutral_only = '--neutral-only' in rest
