@@ -1,1 +1,29 @@
-{"axis":"+Z","family":"hinge_boring_bit","geometry":{"cutting_diameter":35,"cutting_head_height":10,"cutting_length":10,"insert_count":2,"overall_length":70,"rake_angle":10,"relief_angle":10,"rotation":"cw","scoring_spur_height":1,"shank_diameter":10,"spur_height":2,"tip_diameter":3},"id":"hinge-boring-bit","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","insert":"tungsten_carbide","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "hinge_boring_bit",
+  "geometry": {
+    "cutting_diameter": 35,
+    "cutting_head_height": 10,
+    "cutting_length": 10,
+    "insert_count": 2,
+    "overall_length": 70,
+    "rake_angle": 10,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "scoring_spur_height": 1,
+    "shank_diameter": 10,
+    "spur_height": 2,
+    "tip_diameter": 3
+  },
+  "id": "hinge-boring-bit",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "insert": "tungsten_carbide",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

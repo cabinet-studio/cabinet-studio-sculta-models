@@ -1,1 +1,19 @@
-{"axis":"+Z","family":"grooving_saw_blade","geometry":{"bore_diameter":22,"cutting_diameter":120,"insert_count":24,"kerf":2.8,"plate_thickness":1.8,"rake_angle":10,"relief_angle":12,"rotation":"cw"},"id":"grooving-saw-blade","material":{"body":"brushed_tool_steel","insert":"tungsten_carbide"},"origin":"mounting_bore_center","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "grooving_saw_blade",
+  "geometry": {
+    "bore_diameter": 22,
+    "cutting_diameter": 120,
+    "insert_count": 24,
+    "kerf": 2.8,
+    "plate_thickness": 1.8,
+    "rake_angle": 10,
+    "relief_angle": 12,
+    "rotation": "cw"
+  },
+  "id": "grooving-saw-blade",
+  "material": { "body": "brushed_tool_steel", "insert": "tungsten_carbide" },
+  "origin": "mounting_bore_center",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

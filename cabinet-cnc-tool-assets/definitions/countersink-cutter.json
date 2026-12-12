@@ -1,1 +1,26 @@
-{"axis":"+Z","family":"countersink_cutter","geometry":{"cutting_diameter":16,"cutting_length":9,"flute_count":3,"overall_length":55,"rake_angle":8,"relief_angle":10,"rotation":"cw","shank_diameter":8,"tip_angle":90,"tip_diameter":2},"id":"countersink-cutter","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "countersink_cutter",
+  "geometry": {
+    "cutting_diameter": 16,
+    "cutting_length": 9,
+    "flute_count": 3,
+    "overall_length": 55,
+    "rake_angle": 8,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 8,
+    "tip_angle": 90,
+    "tip_diameter": 2
+  },
+  "id": "countersink-cutter",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

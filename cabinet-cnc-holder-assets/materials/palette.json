@@ -1,1 +1,8 @@
-{"materials":{"brushed_tool_steel":{"metallic":1.0,"roughness":0.22,"srgb":"#C9CCD0"},"black_oxide_steel":{"metallic":0.85,"roughness":0.48,"srgb":"#2B2E33"},"dark_flute_surface":{"metallic":0.9,"roughness":0.34,"srgb":"#8E9296"},"collet_steel":{"metallic":0.9,"roughness":0.35,"srgb":"#A8ADB3"}}}
+{
+  "materials": {
+    "brushed_tool_steel": { "metallic": 1.0, "roughness": 0.22, "srgb": "#C9CCD0" },
+    "black_oxide_steel": { "metallic": 0.85, "roughness": 0.48, "srgb": "#2B2E33" },
+    "dark_flute_surface": { "metallic": 0.9, "roughness": 0.34, "srgb": "#8E9296" },
+    "collet_steel": { "metallic": 0.9, "roughness": 0.35, "srgb": "#A8ADB3" }
+  }
+}

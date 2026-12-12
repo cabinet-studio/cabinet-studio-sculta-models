@@ -1,1 +1,58 @@
-{"id":"hsk63f-er32","family":"hsk_collet_chuck","interface":"HSK63F","units":"mm","axis":"+Z","origin":"gauge_plane","verified_manufacturer_spec":false,"geometry":{"gauge_length":70,"flange_diameter":63,"taper_gauge_diameter":38.009,"taper_length":25,"taper_tip_diameter":35.51,"nut_diameter":50,"nut_length":26,"nut_slots":6,"nose_diameter":39,"collet_series":"ER32","collet_diameter":33,"collet_length":40,"clamp_range_mm":[2,20],"nut_thread":"M40x1.5","pull_stud_thread":null,"wrench_flats":null,"hollow_bore_diameter":30,"gripper_groove_diameter_mm":53,"gripper_groove_width_mm":5,"installed_tool_diameter_mm":12,"tool_stickout_mm":30,"internal_bore_diameter_mm":14,"nut_type":"slotted"},"material":{"body":"brushed_tool_steel","nut":"black_oxide_steel","collet":"collet_steel","tool":"brushed_tool_steel"},"sources":[{"title":"Techniks CNC Router Catalog 2022, HSK63F x ER32 70mm slotted nut (30000, D 50mm nut)","url":"https://www.techniksusa.com/downloads/catalogs/CNC_Router_Catalog_2022_web.pdf"},{"title":"Klein (sistemiklein) 2026 catalog, HSK63F collet chucks T118.976.R (A 75 variant, nut D 50, face D1 63, ER32)","url":"https://www.sistemiklein.com/img/cms/Catalogo_7_26_ING_B.pdf"},{"title":"DIN 69893 HSK63 nominal taper/face diameters (face D63, taper D48 at face, 1:10) via machine taper chart","url":"https://machinistcentral.com/handbook/pdf/machine-taper-chart.pdf"},{"title":"Bright-Tools 2023 HSK catalog p.46 (D.48) HSK-F taper standard DIN 69893/ISO 12164: HSK63F d1 63 d2 38.009 d3 53 l1 25 l2 5 f1 26 f2 42 f3 18","url":"https://www.bright-tools.com/uploads/file/2023-hsk-tools.pdf"}]}
+{
+  "id": "hsk63f-er32",
+  "family": "hsk_collet_chuck",
+  "interface": "HSK63F",
+  "units": "mm",
+  "axis": "+Z",
+  "origin": "gauge_plane",
+  "verified_manufacturer_spec": false,
+  "geometry": {
+    "gauge_length": 70,
+    "flange_diameter": 63,
+    "taper_gauge_diameter": 38.009,
+    "taper_length": 25,
+    "taper_tip_diameter": 35.51,
+    "nut_diameter": 50,
+    "nut_length": 26,
+    "nut_slots": 6,
+    "nose_diameter": 39,
+    "collet_series": "ER32",
+    "collet_diameter": 33,
+    "collet_length": 40,
+    "clamp_range_mm": [2, 20],
+    "nut_thread": "M40x1.5",
+    "pull_stud_thread": null,
+    "wrench_flats": null,
+    "hollow_bore_diameter": 30,
+    "gripper_groove_diameter_mm": 53,
+    "gripper_groove_width_mm": 5,
+    "installed_tool_diameter_mm": 12,
+    "tool_stickout_mm": 30,
+    "internal_bore_diameter_mm": 14,
+    "nut_type": "slotted"
+  },
+  "material": {
+    "body": "brushed_tool_steel",
+    "nut": "black_oxide_steel",
+    "collet": "collet_steel",
+    "tool": "brushed_tool_steel"
+  },
+  "sources": [
+    {
+      "title": "Techniks CNC Router Catalog 2022, HSK63F x ER32 70mm slotted nut (30000, D 50mm nut)",
+      "url": "https://www.techniksusa.com/downloads/catalogs/CNC_Router_Catalog_2022_web.pdf"
+    },
+    {
+      "title": "Klein (sistemiklein) 2026 catalog, HSK63F collet chucks T118.976.R (A 75 variant, nut D 50, face D1 63, ER32)",
+      "url": "https://www.sistemiklein.com/img/cms/Catalogo_7_26_ING_B.pdf"
+    },
+    {
+      "title": "DIN 69893 HSK63 nominal taper/face diameters (face D63, taper D48 at face, 1:10) via machine taper chart",
+      "url": "https://machinistcentral.com/handbook/pdf/machine-taper-chart.pdf"
+    },
+    {
+      "title": "Bright-Tools 2023 HSK catalog p.46 (D.48) HSK-F taper standard DIN 69893/ISO 12164: HSK63F d1 63 d2 38.009 d3 53 l1 25 l2 5 f1 26 f2 42 f3 18",
+      "url": "https://www.bright-tools.com/uploads/file/2023-hsk-tools.pdf"
+    }
+  ]
+}

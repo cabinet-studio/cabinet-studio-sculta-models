@@ -1,1 +1,26 @@
-{"axis":"+Z","family":"pcd_diamond_cutter","geometry":{"cutting_diameter":12,"cutting_length":30,"insert_count":6,"insert_rows":3,"overall_length":75,"rake_angle":8,"relief_angle":10,"rotation":"cw","shank_diameter":12},"id":"pcd-diamond-cutter","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","insert":"pcd_cutting_insert","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "pcd_diamond_cutter",
+  "geometry": {
+    "cutting_diameter": 12,
+    "cutting_length": 30,
+    "insert_count": 6,
+    "insert_rows": 3,
+    "overall_length": 75,
+    "rake_angle": 8,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 12
+  },
+  "id": "pcd-diamond-cutter",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "insert": "pcd_cutting_insert",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

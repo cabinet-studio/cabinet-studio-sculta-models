@@ -1,1 +1,27 @@
-{"axis":"+Z","family":"ball_nose_cutter","geometry":{"corner_radius":4,"cutting_diameter":8,"cutting_length":20,"core_diameter":4.8,"flute_count":2,"helix_angle":25,"overall_length":60,"rake_angle":10,"relief_angle":10,"rotation":"cw","shank_diameter":8},"id":"ball-nose-cutter","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "ball_nose_cutter",
+  "geometry": {
+    "corner_radius": 4,
+    "cutting_diameter": 8,
+    "cutting_length": 20,
+    "core_diameter": 4.8,
+    "flute_count": 2,
+    "helix_angle": 25,
+    "overall_length": 60,
+    "rake_angle": 10,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 8
+  },
+  "id": "ball-nose-cutter",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

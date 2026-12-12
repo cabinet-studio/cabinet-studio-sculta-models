@@ -1,1 +1,27 @@
-{"axis":"+Z","family":"dovetail_cutter","geometry":{"cutting_diameter":14,"cutting_length":12,"flare_height":8,"flute_count":2,"neck_diameter":8,"neck_length":4,"overall_length":55,"rake_angle":8,"relief_angle":10,"rotation":"cw","shank_diameter":8},"id":"dovetail-cutter","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "dovetail_cutter",
+  "geometry": {
+    "cutting_diameter": 14,
+    "cutting_length": 12,
+    "flare_height": 8,
+    "flute_count": 2,
+    "neck_diameter": 8,
+    "neck_length": 4,
+    "overall_length": 55,
+    "rake_angle": 8,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "shank_diameter": 8
+  },
+  "id": "dovetail-cutter",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

@@ -1,1 +1,28 @@
-{"axis":"+Z","family":"compression_spiral","geometry":{"cutting_diameter":9.5,"cutting_length":25,"core_diameter":5.7,"downcut_helix_angle":30,"flute_count":3,"overall_length":76,"rake_angle":12,"relief_angle":9,"rotation":"cw","shank_diameter":9.525,"upcut_helix_angle":30,"upcut_length":6},"id":"compression-spiral-9.5-z3","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "compression_spiral",
+  "geometry": {
+    "cutting_diameter": 9.5,
+    "cutting_length": 25,
+    "core_diameter": 5.7,
+    "downcut_helix_angle": 30,
+    "flute_count": 3,
+    "overall_length": 76,
+    "rake_angle": 12,
+    "relief_angle": 9,
+    "rotation": "cw",
+    "shank_diameter": 9.525,
+    "upcut_helix_angle": 30,
+    "upcut_length": 6
+  },
+  "id": "compression-spiral-9.5-z3",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}

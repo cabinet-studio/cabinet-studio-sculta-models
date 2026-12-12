@@ -1,1 +1,30 @@
-{"axis":"+Z","family":"blind_hole_drill","geometry":{"cutting_diameter":5,"cutting_length":27,"core_diameter":3,"flute_count":2,"helix_angle":25,"overall_length":57,"rake_angle":10,"relief_angle":10,"rotation":"cw","scoring_spur_height":0.7,"shank_diameter":10,"spur_height":1.5,"tip_diameter":1.2,"drive_flat_depth":0.8},"id":"blind-hole-drill","material":{"body":"aged_amber_carbide","cutting_edge":"polished_cutting_edge","flute":"dark_flute_surface","shank":"brushed_tool_steel"},"origin":"tool_tip","units":"mm","verified_manufacturer_spec":false}
+{
+  "axis": "+Z",
+  "family": "blind_hole_drill",
+  "geometry": {
+    "cutting_diameter": 5,
+    "cutting_length": 27,
+    "core_diameter": 3,
+    "flute_count": 2,
+    "helix_angle": 25,
+    "overall_length": 57,
+    "rake_angle": 10,
+    "relief_angle": 10,
+    "rotation": "cw",
+    "scoring_spur_height": 0.7,
+    "shank_diameter": 10,
+    "spur_height": 1.5,
+    "tip_diameter": 1.2,
+    "drive_flat_depth": 0.8
+  },
+  "id": "blind-hole-drill",
+  "material": {
+    "body": "aged_amber_carbide",
+    "cutting_edge": "polished_cutting_edge",
+    "flute": "dark_flute_surface",
+    "shank": "brushed_tool_steel"
+  },
+  "origin": "tool_tip",
+  "units": "mm",
+  "verified_manufacturer_spec": false
+}
