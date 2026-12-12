@@ -1,6 +1,11 @@
 # Sculta workspace
 
-Work folder for [sculta](https://github.com/wrong-nebula/sculta), a headless 3D modeling engine. Uses the published `sculta-3d` CLI via `npx` — no clone, build, or global install.
+Work folder for [sculta](https://github.com/wrong-nebula/sculta), a headless 3D modeling engine. Uses the published `sculta-3d` engine pinned in the root `package.json` — no clone or native build.
+
+## Prerequisites
+
+- Bun >= 1.4.0. Run `bun install --frozen-lockfile` at the repo root once: it installs the pinned `sculta-3d@0.4.6` engine the build scripts load (exact pin; they otherwise fall back to a warm `npx` cache).
+- Blender (on PATH, or `BLENDER_BIN`) — only for rebuilding assets, which renders preview PNGs. `--check` and the test suites do not need it, except the custom-definition CLI round-trip test in `geometry.test.ts`.
 
 ## Build a model
 

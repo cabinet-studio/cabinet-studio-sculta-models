@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["node", "bun-types"]
+  },
+  "include": [
+    "shared/**/*.ts",
+    "cabinet-cnc-tool-assets/**/*.ts",
+    "cabinet-cnc-holder-assets/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}

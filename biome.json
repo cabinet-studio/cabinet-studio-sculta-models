@@ -1,0 +1,19 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
+  "files": {
+    "includes": [
+      "shared/**",
+      "cabinet-cnc-tool-assets/generators/**",
+      "cabinet-cnc-tool-assets/scripts/**",
+      "cabinet-cnc-tool-assets/tests/**",
+      "cabinet-cnc-holder-assets/generators/**",
+      "cabinet-cnc-holder-assets/scripts/**",
+      "cabinet-cnc-holder-assets/tests/**",
+      "*.ts",
+      "*.json"
+    ]
+  },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  "linter": { "enabled": true, "rules": { "preset": "recommended" } }
+}

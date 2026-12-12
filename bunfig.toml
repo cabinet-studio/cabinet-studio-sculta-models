@@ -1,0 +1,17 @@
+[fmt]
+useTabs = false
+tabWidth = 2
+printWidth = 100
+semi = true
+singleQuote = true
+trailingComma = "all"
+sortImports = true
+sortPackageJson = true
+ignorePatterns = [
+  "cabinet-cnc-tool-assets/metadata/**",
+  "cabinet-cnc-tool-assets/validation/**",
+  "cabinet-cnc-tool-assets/manifest.json",
+  "cabinet-cnc-holder-assets/metadata/**",
+  "cabinet-cnc-holder-assets/validation/**",
+  "cabinet-cnc-holder-assets/manifest.json",
+]
