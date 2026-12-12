@@ -110,11 +110,10 @@
     }
   },
   "svg": {
-    "bytes": 51853
+    "bytes": 503121
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 10
+    "dimensions": 3
   },
   "glb": {
     "images": [

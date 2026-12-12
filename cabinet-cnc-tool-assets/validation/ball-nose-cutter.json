@@ -7,16 +7,16 @@
   "parts": [
     "tool_body"
   ],
-  "triangles": 5670,
+  "triangles": 5666,
   "budget": 30000,
   "sculta": {
     "ok": true,
     "invariants": {
       "tool_body": {
-        "verts": 2837,
-        "edges": 8505,
-        "faces": 5670,
-        "tris": 5670,
+        "verts": 2835,
+        "edges": 8499,
+        "faces": 5666,
+        "tris": 5666,
         "euler": 2,
         "genus": 0,
         "watertight": true,
@@ -27,28 +27,28 @@
         "degenerate_faces": 0,
         "nan_verts": 0,
         "components": 1,
-        "signed_volume": 2861.555635750012,
-        "volume": 2861.555635750012,
-        "surface_area": 1617.6377666245476,
+        "signed_volume": 2861.5554926140667,
+        "volume": 2861.5554926140667,
+        "surface_area": 1617.63774431333,
         "bbox_min": [
-          -3.9999999999999973,
-          -4,
+          -3.999999999999998,
+          -4.000000000000003,
           3.552713678800501e-15
         ],
         "bbox_max": [
-          3.9999999999999982,
-          4,
+          3.9999999999999987,
+          3.9999999999999987,
           60
         ],
         "size": [
-          7.999999999999996,
-          8,
+          7.9999999999999964,
+          8.000000000000002,
           60
         ],
         "tags": {
           "bottom": 132,
-          "loft": 2415,
-          "side": 974,
+          "loft": 2413,
+          "side": 972,
           "surface": 2023,
           "top": 126
         }
@@ -110,16 +110,15 @@
       "TOROIDAL_SURFACE": 0,
       "B_SPLINE_SURFACE": 0,
       "B_SPLINE_CURVE": 0,
-      "PLANE": 2550,
-      "ADVANCED_FACE": 2552
+      "PLANE": 2548,
+      "ADVANCED_FACE": 2550
     }
   },
   "svg": {
-    "bytes": 92483
+    "bytes": 691524
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 9
+    "dimensions": 1
   },
   "glb": {
     "images": [
@@ -148,8 +147,8 @@
     ]
   },
   "raw": {
-    "binLength": 187496,
-    "binSha256": "dd2767a8a5148079029cdf771918bbce5ad998f8404467adadd57ca628056510"
+    "binLength": 190384,
+    "binSha256": "680c0fc83984410a99b6878a2e8d0762526f525695743268c2a3b7daedef6af4"
   },
   "visual": {
     "reviewed": false,

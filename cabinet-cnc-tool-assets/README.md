@@ -7,11 +7,13 @@ toolpath generation, material removal and machine safety must never use it.
 
 ## Regenerate
 
+Requires Bun >= 1.4.0 (root `bun install --frozen-lockfile` installs the pinned sculta-3d@0.4.6 engine) and Blender on PATH or via `BLENDER_BIN` (preview PNGs are Blender renders). `--check --all` needs only the engine. SolidCraft sheets live in `exports/blueprints/` (input and published sheet in one place).
+
 ```sh
-node scripts/build.mjs --id compression-spiral-9.5-z3
-node scripts/build.mjs --all
-node scripts/build.mjs --check --all
-node scripts/build.mjs --definition /tmp/custom.json --output /tmp/custom-out
+bun scripts/build.ts --id compression-spiral-9.5-z3
+bun scripts/build.ts --all
+bun scripts/build.ts --check --all
+bun scripts/build.ts --definition /tmp/custom.json --output /tmp/custom-out
 ```
 
 ## Previews

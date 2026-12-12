@@ -7,16 +7,16 @@
   "parts": [
     "tool_body"
   ],
-  "triangles": 5124,
+  "triangles": 5120,
   "budget": 10000,
   "sculta": {
     "ok": true,
     "invariants": {
       "tool_body": {
-        "verts": 2564,
-        "edges": 7686,
-        "faces": 5124,
-        "tris": 5124,
+        "verts": 2562,
+        "edges": 7680,
+        "faces": 5120,
+        "tris": 5120,
         "euler": 2,
         "genus": 0,
         "watertight": true,
@@ -27,9 +27,9 @@
         "degenerate_faces": 0,
         "nan_verts": 0,
         "components": 1,
-        "signed_volume": 5756.507736204004,
-        "volume": 5756.507736204004,
-        "surface_area": 2682.753060662775,
+        "signed_volume": 5756.507736219707,
+        "volume": 5756.507736219707,
+        "surface_area": 2682.7530602776847,
         "bbox_min": [
           -11.999999999999996,
           -11.999999999999996,
@@ -50,9 +50,9 @@
           "bottom": 189,
           "front": 25,
           "left": 15,
-          "loft": 1296,
-          "side": 642,
-          "surface": 2334,
+          "loft": 1294,
+          "side": 641,
+          "surface": 2333,
           "top": 571
         }
       }
@@ -107,16 +107,15 @@
       "TOROIDAL_SURFACE": 1,
       "B_SPLINE_SURFACE": 0,
       "B_SPLINE_CURVE": 0,
-      "PLANE": 1363,
-      "ADVANCED_FACE": 1369
+      "PLANE": 1361,
+      "ADVANCED_FACE": 1367
     }
   },
   "svg": {
-    "bytes": 87372
+    "bytes": 611787
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 10
+    "dimensions": 4
   },
   "glb": {
     "images": [
@@ -145,8 +144,8 @@
     ]
   },
   "raw": {
-    "binLength": 178012,
-    "binSha256": "060887cd3a508cef0f6d74177aea65481124085a148c2c3c1607c521de32b9ea"
+    "binLength": 177924,
+    "binSha256": "ccf3b8aed72062ad48aa6300a3b14fa551d7797837b5fd98a8cc196dbe2d5357"
   },
   "visual": {
     "reviewed": false,

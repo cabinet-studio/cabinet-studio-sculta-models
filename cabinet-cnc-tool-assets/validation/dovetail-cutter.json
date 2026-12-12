@@ -29,7 +29,7 @@
         "components": 1,
         "signed_volume": 3066.803290926653,
         "volume": 3066.803290926653,
-        "surface_area": 1697.8575276442364,
+        "surface_area": 1697.8575276442375,
         "bbox_min": [
           -6.999999999999998,
           -7,
@@ -113,11 +113,10 @@
     }
   },
   "svg": {
-    "bytes": 68790
+    "bytes": 674132
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 11
+    "dimensions": 5
   },
   "glb": {
     "images": [
@@ -147,7 +146,7 @@
   },
   "raw": {
     "binLength": 110200,
-    "binSha256": "191bea53c8b9405a7988ab53a53773a51b406845c203261a8bd7cf435b2674d6"
+    "binSha256": "a0687783044c7ee58ae2aacd5e6cf85d79ee3965860e0e31c637a57c93e41d12"
   },
   "visual": {
     "reviewed": false,

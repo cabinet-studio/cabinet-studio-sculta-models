@@ -2,21 +2,21 @@
   "id": "countersink-cutter",
   "family": "countersink_cutter",
   "ok": true,
-  "offsetDeg": 7.5,
-  "tried": 1,
+  "offsetDeg": 125,
+  "tried": 6,
   "parts": [
     "tool_body"
   ],
-  "triangles": 3120,
+  "triangles": 3084,
   "budget": 10000,
   "sculta": {
     "ok": true,
     "invariants": {
       "tool_body": {
-        "verts": 1562,
-        "edges": 4680,
-        "faces": 3120,
-        "tris": 3120,
+        "verts": 1544,
+        "edges": 4626,
+        "faces": 3084,
+        "tris": 3084,
         "euler": 2,
         "genus": 0,
         "watertight": true,
@@ -27,33 +27,33 @@
         "degenerate_faces": 0,
         "nan_verts": 0,
         "components": 1,
-        "signed_volume": 3144.169748299395,
-        "volume": 3144.169748299395,
-        "surface_area": 1773.3705827769606,
+        "signed_volume": 3144.2078213535115,
+        "volume": 3144.2078213535115,
+        "surface_area": 1773.4009200500445,
         "bbox_min": [
-          -8,
           -7.999999999999998,
-          -3.552713678800501e-15
+          -8,
+          0
         ],
         "bbox_max": [
-          7.900530291591734,
-          7.999999999999998,
+          7.848861508045443,
+          8,
           55
         ],
         "size": [
-          15.900530291591734,
-          15.999999999999996,
+          15.848861508045442,
+          16,
           55
         ],
         "tags": {
-          "back": 15,
-          "cap": 422,
-          "front": 25,
-          "left": 117,
-          "loft": 1532,
-          "profile": 446,
-          "side": 252,
-          "top": 311
+          "back": 16,
+          "cap": 414,
+          "front": 22,
+          "left": 121,
+          "loft": 1503,
+          "profile": 436,
+          "side": 257,
+          "top": 315
         }
       }
     },
@@ -69,13 +69,13 @@
       "z": 3.5,
       "flutes": 3,
       "outerRadius": 4.5,
-      "floorRadius": 2.716
+      "floorRadius": 2.718
     },
     {
       "z": 8,
       "flutes": 3,
       "outerRadius": 8,
-      "floorRadius": 4.8309
+      "floorRadius": 4.8322
     }
   ],
   "extents": {
@@ -85,7 +85,7 @@
       0
     ],
     "max": [
-      7.9005,
+      7.8489,
       8,
       55
     ]
@@ -106,17 +106,16 @@
       "SPHERICAL_SURFACE": 0,
       "TOROIDAL_SURFACE": 0,
       "B_SPLINE_SURFACE": 0,
-      "B_SPLINE_CURVE": 1,
-      "PLANE": 1549,
-      "ADVANCED_FACE": 1556
+      "B_SPLINE_CURVE": 0,
+      "PLANE": 1520,
+      "ADVANCED_FACE": 1529
     }
   },
   "svg": {
-    "bytes": 80513
+    "bytes": 556203
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 10
+    "dimensions": 4
   },
   "glb": {
     "images": [
@@ -145,8 +144,8 @@
     ]
   },
   "raw": {
-    "binLength": 114272,
-    "binSha256": "f077c69a160bed4945b5b66c639583c1b09ea4a34c721f3470470604dc58e455"
+    "binLength": 113356,
+    "binSha256": "a721a6a218e9f488945d9c63a2e8389407ab19cf172b1ce60f1e6b73f0115cab"
   },
   "visual": {
     "reviewed": false,

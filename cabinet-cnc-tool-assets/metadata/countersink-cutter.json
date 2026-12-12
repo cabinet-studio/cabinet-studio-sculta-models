@@ -110,8 +110,8 @@
     }
   ],
   "build": {
-    "fluteOffsetDeg": 7.5,
-    "tried": 1
+    "fluteOffsetDeg": 125,
+    "tried": 6
   },
   "notes": {
     "visualOnly": "Textured GLB is a visual mesh only; never use for feeds, radius compensation, collision tolerances, toolpath generation, material removal or machine safety.",

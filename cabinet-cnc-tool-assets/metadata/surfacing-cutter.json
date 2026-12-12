@@ -107,7 +107,7 @@
       "part": "insert_01"
     },
     {
-      "feature": "carbide_insert",
+      "feature": "non_cutting_surface",
       "source": "part",
       "part": "screw_01"
     },
@@ -117,7 +117,7 @@
       "part": "insert_02"
     },
     {
-      "feature": "carbide_insert",
+      "feature": "non_cutting_surface",
       "source": "part",
       "part": "screw_02"
     },
@@ -127,7 +127,7 @@
       "part": "insert_03"
     },
     {
-      "feature": "carbide_insert",
+      "feature": "non_cutting_surface",
       "source": "part",
       "part": "screw_03"
     },

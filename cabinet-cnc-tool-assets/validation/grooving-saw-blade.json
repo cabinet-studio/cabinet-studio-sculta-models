@@ -1475,11 +1475,10 @@
     }
   },
   "svg": {
-    "bytes": 78358
+    "bytes": 611202
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 6
+    "dimensions": 2
   },
   "glb": {
     "images": [
@@ -1687,7 +1686,7 @@
   },
   "raw": {
     "binLength": 70824,
-    "binSha256": "d8489f5575f6f3a162451cd5233c5ccc9a2ef8935b0ffd32aae3e53c714098bf"
+    "binSha256": "84c4391949284990e5d96a0ed36c3f5874720d2a192b8a437bdce20ae7fe52db"
   },
   "visual": {
     "reviewed": false,

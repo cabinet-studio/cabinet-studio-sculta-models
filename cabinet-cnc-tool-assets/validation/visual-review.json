@@ -1,154 +1,154 @@
 {
   "compression-spiral-9.5-z3": {
-    "front_sha256": "46d6513dde165e368d3b5f12e6041b62f1f657bf62256295d78c0a5db0ab45ee",
-    "iso_sha256": "6ab2961bb95270f7eed896571605031b93de9d45892cfdda2cd79f43dfda01ac",
-    "quad_sha256": "120560b0549aa36baf6d80002775b61ff1bc79cf395c8c04f7ce24d6e1faacda",
-    "svg_sha256": "3b7ef722bad9c8b89c4fecbd217645de11e83d40e7454d2a3ed34962c4dc8639",
+    "front_sha256": "c3ba5ca658228b043774991543853c37fdab4c07a5cf70996a2dec67b63762f2",
+    "iso_sha256": "8dd62a5e095b605176940ee690b24c00b3bcd58ce9d4a547b43b318dc715c97e",
+    "quad_sha256": "64bebe2e4aed58058e0d9c2b39713f1101d672d209ac6f0dd51f80850a07071f",
+    "svg_sha256": "a68377e9528b7262c08399fa640decf786f705c3d86fd8bf176d26a2b397972f",
     "observations": "Quad: steel, opposed up/down helix bands meeting at the transition, clean flutes.",
-    "blueprint_observations": "REV 03 sheet: end projection; radial section at the band transition Z=10; both iso cells; axial schematic noting the up/down bands and Lu."
+    "blueprint_observations": "SolidCraft A3 sheet (2:1): shaded elevation (Ø9.52, 76.00 overall, opposed helices at the tip), end view A (plain circle), shaded isometric showing the up/down flute bands; cutting_length REF 25 note."
   },
   "upcut-spiral": {
-    "front_sha256": "7712a2261aa8dfb06052e2a0bc4c460e24d7ea2e57af92a1effe4fcfbf586ae9",
-    "iso_sha256": "466927b8f455c53ce5c31e0e507caf7082e6b101243a814a5b6f388888dfa2a8",
-    "quad_sha256": "b212b2a93a85546205afe6faab09996b67d99284c73844318b182b2cd8b3dffd",
-    "svg_sha256": "39b2b83f5d27dd0b05c841a8b38bd34f986cc4e27fd369beb4528a016aedaaec",
+    "front_sha256": "90b962e0dfcd231ed73d4a5756547847fb1e812b0d15544bfcff94fd54ab06da",
+    "iso_sha256": "dc75efea76b4722b903f137bd68f61e30c78fd64873502d1be0cb775dd2fdd7d",
+    "quad_sha256": "a3ee6145e7365b304e0643e24efd03eb75592e715f4c883a67c519b06967b858",
+    "svg_sha256": "4d54eec7ea945a6452db8425fef922b117014c7cef7905cfb63cdb9f8e2286bd",
     "observations": "Quad: steel, up-cut helix, smooth flutes.",
-    "blueprint_observations": "REV 03 sheet: end projection Ø6.35; radial section at Z=10; both iso cells; axial schematic with RH helix note."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): wireframe elevation (Ø6.35), end view A (plain circle), wireframe isometric with helical flutes; overall REF 63.5 note; source geometry from GLB mesh, reconstructed faces."
   },
   "downcut-spiral": {
-    "front_sha256": "95f8107dcb88d84ab4711865e5165699ae78b3383d2cd667dcd55f93133090cb",
-    "iso_sha256": "99fc6b1a005f1bf1697892b365b7bf4d2901e9a13ab1ed2adb6f7b52dc5b9091",
-    "quad_sha256": "67633ff2d965ac1d02930fd40b7b3e15aed5281ce3d7a7927e232e4e5f55cad8",
-    "svg_sha256": "18398b13abd398800c167b05af8811bce3d4e268750f798206a809dbd7264a62",
+    "front_sha256": "ba5e7a51c962d7e2bcfdb33cac8eef9a2f935d6df3ce7e666e5cd35155db7568",
+    "iso_sha256": "e2082dd8ecaeacf5ea9491f21602443306daaea1a330f31589c58a216f935bf2",
+    "quad_sha256": "b078663f65e67e084c8eb4b3fa3063e07fae8e4aeb9f658d37c2f7765d62c7d8",
+    "svg_sha256": "e3c2f9fe841822541383bb79d214237120667826d7df99778f216e4f71c51272",
     "observations": "Quad: steel, down-cut helix, smooth flutes.",
-    "blueprint_observations": "REV 03 sheet: end projection Ø6.35; radial section at Z=10; both iso cells; axial schematic with RH helix note."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): wireframe elevation (Ø6.00), end view A (plain circle), wireframe isometric with helical flutes; overall REF 60 note; source geometry from GLB mesh, reconstructed faces."
   },
   "straight-cutter": {
-    "front_sha256": "3616ecffeb6927970f48283138f6bf100fe89782fbf215bf61f74b0a78cd5bd9",
-    "iso_sha256": "e1fde3a4357ea107e414a92f084f6ac33d324e2e7f57dfcbee4f7ffa8e86c754",
+    "front_sha256": "9e279e75b7dd90a05a0d50ebac63efb6f32ee151605365839682e30caba7ef68",
+    "iso_sha256": "fac83e1fa4d755fe5ea812fb38eeed73a97c0d1af56cd6ede96d05afda1d47c7",
     "quad_sha256": "2327b5873a0c0199747dc6792d0896d2af05a8a75029a1ddf5bfbcb2e0ba7e57",
-    "svg_sha256": "1ec4f10329d9a0b459667a53c333206df4192fcf55c2cadb2fb5b592e52eb8a4",
+    "svg_sha256": "ee6b804a6c51d56d7d673c47ae65af88f4491719e96e23ab88e7fb7a2cdc97e8",
     "observations": "Quad: steel, straight flutes, flat end, even finish.",
-    "blueprint_observations": "REV 03 sheet: end projection Ø6 cutting / Ø12 collision; radial section through the cutting depth; both iso cells; axial schematic with lip-plane datum."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded elevation (Ø12.70, 63.50 overall), end view A (plain circle), shaded isometric with the straight flute visible."
   },
   "blind-hole-drill": {
-    "front_sha256": "46605f3765349722715cf84b4bd2d21630ddd42f581c33f9e85aa01477a162ea",
-    "iso_sha256": "b89442360b7a54882c5949ccc95e5e067744313299ae13e3631bae890d581a93",
-    "quad_sha256": "09a81f03b2b79fd563224b6aa47ea251cce7f02e2b38d4c89a5efa23b732363b",
-    "svg_sha256": "11e75ea49c8c5bcd513c0ca3e35d32e815707bf7618f08cbbde580058c6cd202",
+    "front_sha256": "42f59a5d8ad6d0555deb283bd2a138cca736230d162ebdcfd5eb34800ac4f258",
+    "iso_sha256": "1d5fa49ee5e259c16919c079f2c06875a7010196139bf9ea573ad57b205f371d",
+    "quad_sha256": "d0d767641b684704371e1b37356c49961c95b99572fd7247e29acf4802aa7d90",
+    "svg_sha256": "08c795dfb343ae80723bd4fa2f172c71f8ca99c2e651fe7f24d129650cdc0ed8",
     "observations": "Quad: steel shank, short fluted head, brad-point tip, smooth finish.",
-    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the head at z*; cutting-end and full-shank iso cells; axial schematic with lip-plane datum and h1/h2."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): wireframe elevation (Ø10.00 shank, twist flutes, spur tip), end view A with drive-flat chord, wireframe isometric; overall REF 57 note; sheet note: source geometry from GLB mesh, reconstructed faces (STEP incomplete in SolidCraft)."
   },
   "through-hole-drill": {
-    "front_sha256": "574a2c2672c1517f0d33d649bf3d7934a4114387ec34eee936b47afdb862bd91",
-    "iso_sha256": "d9c06f531e2a505fe25b2d5e5c8c2b7536be44c14628672164ffa1cfbae9083e",
-    "quad_sha256": "badc30f865cb1a652808193a0e4bd98bb4fcc160cbe9e484228c3bfa07311672",
-    "svg_sha256": "f5bee4a38977c319fd57ed160c41f978ee01bacba8589f3a89f7141c26b84645",
+    "front_sha256": "8efcab1b8a727ea6c7c5da63f2ef836fc7fa69cd8f21acfa03a51c8f710572da",
+    "iso_sha256": "996146ed9cd8f61c578a128d05c7bed79951c52b79cf5aa6f814a29b7b82501d",
+    "quad_sha256": "2f2265e72fb0e984e30bf19655247133bda5a8323aeb802f84b66e9fb99c5a86",
+    "svg_sha256": "aa86398c38a240c1ef357c93581125a7d4822b1c6d035f960e12747d25f8eeef",
     "observations": "Quad: steel, long flutes, crisp drill point.",
-    "blueprint_observations": "REV 03 sheet: end projection Ø7.5 cutting / Ø9.5 collision; radial section at Z=1.25 for the through plan; both iso cells; axial schematic with h1/h2 from the lip plane."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): wireframe elevation (Ø10.00 shank, twist flutes, pointed tip), end view A with drive-flat chord, wireframe isometric; overall REF 57 note; source geometry from GLB mesh, reconstructed faces."
   },
   "hinge-boring-bit": {
-    "front_sha256": "dacaa4cf2ca03b0f2d905e5602bbcd5dd8bb5cb1a8504019dbdeb55d69863a80",
-    "iso_sha256": "f1adba0d73f7e3a5d64d99fa50a9ec8fed21723aee73ee45023be252dd42f76f",
+    "front_sha256": "763d61b4c49a454ddc7554cd17ae7c7da47f97ee963bb07202079e45e54f5d75",
+    "iso_sha256": "998cf04d128eb6c986157b7d8b46ad382ea05732b93733fceb2ddc949fef07b1",
     "quad_sha256": "0855fb4d6ee1c8333740155864a28265824a8309fc3fcb44ab2c93465953a24f",
-    "svg_sha256": "98ea525685eb0be15c161465cc1fb9a27c1de9d59d31ecbae0baa011dad0068c",
+    "svg_sha256": "3dddd6294983ee1a0a9c2b3ba52f82fc4da394e6bae30a63fbbbbbaf1e789e99",
     "observations": "Quad: steel, hinge head with reduced shank, drill point.",
-    "blueprint_observations": "REV 03 sheet: end projection with Ø35 collision envelope; radial section at z*; head-only x2 iso cell under a hairline envelope; axial schematic with h1/h2 from the lip plane."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded front elevation (Ø35.00 head, Ø10.00 shank, 70.00 overall, 1.00 spur), end view A from +Z (annulus), shaded isometric of head disc and spurs."
   },
   "pcd-diamond-cutter": {
-    "front_sha256": "af47385ff1c2a09addb6580b5f315ac75b545cba0cf1a067e36dd52996756524",
-    "iso_sha256": "8cf1f6bb0667525fb4e337a0461d5956290e155b15f9ad1b408a259004713daa",
+    "front_sha256": "2bad5615fef7c1021827b313bef4274891a4aa2480f8ff8f9d980286ccc9fb82",
+    "iso_sha256": "06868b1ea35657079a080600bed56cbc94723d827373e69f146d710d8940df48",
     "quad_sha256": "ecde835a47924455883b7c6dc8318f49808f99a2f3f8fbe13ca8a06a937ea21d",
-    "svg_sha256": "59f4134aad4d72a04354b91bc88c5b4740a24b1d3858c9c6e9b692f3cbadfbe8",
+    "svg_sha256": "eb721de517359e87c4cbde8b9968d7e4e4d6720e15e7c2763ad30390589e1cd6",
     "observations": "Quad: grey PCD insert ring on a steel body, flat face.",
-    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section at the flat face (z*=1); both iso cells; axial schematic with shallow h1."
+    "blueprint_observations": "SolidCraft A3 sheet (2:1): shaded elevation (Ø12.00, 75.00 overall, 29.98 insert rows), end view A (plain circle), shaded isometric with three dark insert rows."
   },
   "cylinder-boring-bit": {
-    "front_sha256": "386bf38bbf0a27854a77d22d401928250a3a66187109147f1a9c8244f2e9d218",
-    "iso_sha256": "53e7da63021b9c7aaa1a5e5f0943f33977f21acb4606833179f12a7ce7d9f16b",
+    "front_sha256": "e97565ef9c7f57c725a5f009e39f571f2b7a235cc914c782c5e72ab6dc412854",
+    "iso_sha256": "b4397c6cf699eeab0af847cc690c1b344fed5989f531b8b6eabe7bcc839b01a3",
     "quad_sha256": "c6fbb60dfa9669c54fece852e9d4220ad5d7deb1df962b5bb05a09655f68deec",
-    "svg_sha256": "72df40d083d176b9d14c16fb5d28be4ac2e307ec74d3e083b46830d81a021680",
+    "svg_sha256": "7e950d00770d26d680a6acbb0a230e4be8fd455743e9e6adadad27f994142a51",
     "observations": "Quad: steel body, amber inserts, fluted cylinder, Ø2.5 tip.",
-    "blueprint_observations": "REV 03 sheet: end projection Ø20 with shank and tip circles; radial section at Z=1.25; both iso cells; axial schematic with the Ø10 shank stub."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded front elevation (Ø20.00 head, Ø10.00 shank, 60.00 overall, 1.00 spur), end view A from +Z (annulus), shaded isometric of head disc and spurs."
   },
   "countersink-cutter": {
-    "front_sha256": "6c8882558933934855b6cde340ad92b6911ec93f9bc736841a2e49bd5a74d98b",
-    "iso_sha256": "2058458230e5fd96e7d9d78f15187d2b1cd9f4263a8b76b7369f6cb300c9c67b",
-    "quad_sha256": "03140398992c3cb5ed6d47886dc3ce636937f0b69b7b62885c43a2b3c0e8d59d",
-    "svg_sha256": "e2b169c45f7ca2d51b654675cd6a0ceff2d98849c8788393fd473205a739100a",
+    "front_sha256": "23be4ebfe94ad423e989145134c67bb64d1245dc9f57296a1c735dd77171567b",
+    "iso_sha256": "b7848b2b7249237402bf42ada8c39fc3e41a9878e1aedfb2bb783feb718d6ad0",
+    "quad_sha256": "a30c32a0bb1555b8d3acae91566ffdf98f8c3ca7cb2cdb9bc7a48612b58d526c",
+    "svg_sha256": "8962f09f90cc865feccb198ad447a51729dc507264e2c184c79d781d42cca2a5",
     "observations": "Quad: steel, conical chamfer head, straight shank.",
-    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the cone; both iso cells; axial schematic with the cone angle and h1/h2."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): shaded front elevation (Ø8.00 shank, 55.00 overall, 9.00 cutting length, 90deg cone), end view A from +Z (Ø16.00 with three flute notches), shaded isometric. Model rebuilt at a 125deg flute offset, within 2.5deg of the drawn phase by 3-flute symmetry."
   },
   "v-groove-cutter": {
-    "front_sha256": "54b814d80de08d97cf1c11a2e8f107658ba11c7abea6cac308bff85a0aed59dc",
-    "iso_sha256": "7de908f90a41a40232b33cea06bbd51317db7567b870a5a0a2238e15967d562b",
+    "front_sha256": "645643708c9a38d140cc85221c451ac8eb8fda23df7c67b810f9844a32b53158",
+    "iso_sha256": "313b0c627c62b69f7f196b4072cf37d991e3af362f5187f083ad6d95a178fa88",
     "quad_sha256": "38d021a41d758439cfee1b050950d29620160c5ca3439b81ac766549533b857e",
-    "svg_sha256": "062141db479a3131cb03b48f74d81a820dc63ac0898a8fa6c5efdd02e2752510",
+    "svg_sha256": "58b14bd3137d6ee78e001c663b3118aed777a14b871bac5d40828c578cb6bc81",
     "observations": "Quad: steel, sharp V-point head.",
-    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section at the V tip (z*=0); both iso cells; axial schematic with the flank angles."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): shaded elevation (Ø8.00 shank, 54.00 overall, pointed 90deg tip), end view A (Ø12.00 with two flute notches), shaded isometric."
   },
   "chamfer-cutter": {
-    "front_sha256": "71e25b75aaa3898b2eac3cac07a27847fa02ccee57a91ce5b4abcd585d71d0d7",
-    "iso_sha256": "2595e567484036bcddd3700ca84b74926e835de454913dce28e42e5a825f4048",
-    "quad_sha256": "09b121d4823e00ff2c29887f6fc5aeca6e96d2273287a13fb611b8f16ebac38f",
-    "svg_sha256": "6a3770c493c853d94b2c2e1ac1c573415beb632340d7a56443cf0ce92664dc25",
+    "front_sha256": "ed56c74448ceda7997e562af76d19502f68cb90830f3ef7eb7b653d3b5a1a181",
+    "iso_sha256": "313dafb3eb3b2d1309a0b278d4cb637c29ee725bcddf634b45a03f0ee6cc2523",
+    "quad_sha256": "db1c8cc1a4c7df65e371e3e3df252f864030855d78f187d98e75ec91809636b1",
+    "svg_sha256": "b5d9b13e8790b8133d0b682c5f035dcce51a6d65bb2876cbf045504e0a2f2d04",
     "observations": "Quad: steel, angled chamfer head, clean edges.",
-    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section at the tip (z*=0); both iso cells; axial schematic with the 45° chamfer."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): shaded front elevation (Ø8.00 shank, 55.00 overall, 9.00 cutting length, 90deg cone), end view A from +Z (Ø18.00 with two flute notches), shaded isometric."
   },
   "surfacing-cutter": {
-    "front_sha256": "e54426115b45a6e7ce675bfd43b1f5f3d80cf2fbb3988ce02c2d8bb6fe6b0b6b",
-    "iso_sha256": "8b5b81cae528a82d8981def1a031d0e71ec4c06cec6f3ea04d008d4e420e0745",
+    "front_sha256": "47b090397032a73f846cb04e1d211e5a0a0f015b2bacba11bd0a4f0944a09702",
+    "iso_sha256": "7e19d093be4fb3e15b2918b2c4a809cb142c9f110fa618228565c5b0db5446d8",
     "quad_sha256": "5361fa8d1a99812e9262dc75c41db8df4d0a70a55c58c87d0206534954264c6e",
-    "svg_sha256": "83b8d96132c69d3043f8ca603c326c4afd1d157c997426c33cc05cbef1947d07",
+    "svg_sha256": "86e2810fab14fe41f4ddeee30621ea9b1aec4d928cd799ce0bc70a142b71ada7",
     "observations": "Quad: steel, wide flat disc head.",
-    "blueprint_observations": "REV 03 sheet: end projection with the wide cutting circle; radial section at the face (z*=1); both iso cells; axial schematic with shallow H1."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded front elevation (Ø35.00 head, Ø12.00 shank, Ø3.00 screw), end view A from +Z (three insert and screw pockets), shaded isometric of the head disc; overall REF 65 note."
   },
   "ball-nose-cutter": {
-    "front_sha256": "7b1ca7e75564fa35ca4d5e2d591a4557c97d621cb2573e8e253e34ccf5618c59",
-    "iso_sha256": "c9f4599b70aafe495ade4b499c47dc01ba95d150d6f1640e8d5ab92e526696cb",
-    "quad_sha256": "0115ef87549417579fe8ea63ca6d52c7cfb3df1dc48a038d679eec745eb22bc9",
-    "svg_sha256": "3dcc4ec9f4a4bfc3e5c07c53c27c7488d0600ae1ccc18843ac7d31454344d505",
+    "front_sha256": "fb87bc3545699b338bf0e590f6e982ddd3630e612aee092d91eebe2b64ed035d",
+    "iso_sha256": "1b5a2ef49fc15e64a0b09909ea3a7a161a8d3c05590005924f706d5f6dcb99d7",
+    "quad_sha256": "a4c445b15b0336a23d32cfff1a12a8f6fc5e1dbf095d69849f315a67cf29e2aa",
+    "svg_sha256": "553ce9c2fe611aaf215263d17835560e3f707282142877fa7a90c2eec61ea0be",
     "observations": "Quad: steel, hemispherical ball head, smooth.",
-    "blueprint_observations": "REV 03 sheet: end projection with cutting circle; radial section at Z=2 through the ball; both iso cells; axial schematic with H1."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded elevation with ball tip and visible flute (Ø8.00), end view A (plain circle), shaded isometric; overall length REF 60 note; spec block lists corner_radius=4, cutting_diameter=8, flute_count=2, helix_angle=25."
   },
   "roundover-cutter": {
-    "front_sha256": "6840d93206cdcd18a1fd2af1452f7de3e2338b7722252c4449cbc4c65fdbab39",
-    "iso_sha256": "b493f5b814946a5eaa13405725e3ad075bac07cda0ac1e5449096aa0df602642",
-    "quad_sha256": "921e58ce1092c5f8827635c3b92dd180aed9ab182d8a86fe7fe0601aadf01827",
-    "svg_sha256": "70e2af1d5d0334ef40407f017cef3b4049604a64eb34c6e1f4c659cd27954064",
+    "front_sha256": "7864303ba20c6b7b2682f2691f862c6c31c6bf8b4bcff426019ffb6a33c2d1e9",
+    "iso_sha256": "49545a273b03041b68a42f308f1132e8407a8d873d5c95fc3cdc698fbe39b728",
+    "quad_sha256": "a280a3fb907706418a47b06460a4e33a6d6fb2acf68db9728d995424ed90442b",
+    "svg_sha256": "efad92698b0f645f2e987185bae5722c2a68610217928a4ac8b52443fd3a5495",
     "observations": "Quad: steel, quarter-round head with back arc.",
-    "blueprint_observations": "REV 03 sheet: end projection with cutting and collision circles; radial section through the round; both iso cells; axial schematic with h1/h2."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): shaded front elevation (Ø24.00 profile, Ø8.00 shank, 58.00 overall, 12.00 cutting length), end view A from +Z (two flute notches), shaded isometric."
   },
   "dovetail-cutter": {
-    "front_sha256": "f534d9dcf28491b418cb05f335577a3efbe79beebdc3b34d0325d142a3e21647",
-    "iso_sha256": "7a0cef065b9a90cee342ae7e136b58a2cb786ac09b3995510f78ef42140fe1f8",
-    "quad_sha256": "bd49dbb1c59ac7414f2219fe13c46e1e9e664b2a2eb5ec435d4034ef20422f99",
-    "svg_sha256": "076413ca3b4f8118b60c2e444a1fc46590d0164db9d9891426272fbbf25b8daf",
+    "front_sha256": "622cc2da0eac7d878a03fb36db2550f6692e3b1257f60290ddfe96589393dcd8",
+    "iso_sha256": "7d5a8403b6b84f45fca0154d562e805f998ed2640c2c05aaa50e385db25a5ced",
+    "quad_sha256": "ef30afb1e3369c99c3a51a5b922645da7173a6c93089594a5f28abb1ac9c98be",
+    "svg_sha256": "22fed8c82edfc33544700071aa76fefca194ba66d8e033e1dabf82545fc60512",
     "observations": "Quad: steel, dovetail head, narrow tip.",
-    "blueprint_observations": "REV 03 sheet: end projection with collision circle; radial section through the dovetail; both iso cells; axial schematic with the dovetail angle."
+    "blueprint_observations": "SolidCraft A3 sheet (3:1): shaded elevation (Ø8.00, 55.00 overall, 11.98/8.00/3.98 flare dims), end view A (annulus with two flute slots), shaded isometric flare head; sheet note: GLB mesh reconstructed via STEP, shaded."
   },
   "t-slot-cutter": {
-    "front_sha256": "6dddfc5d3841cdbffea46a3fa845fc49a9e48f10c555f1396efb072abd9ea7a4",
-    "iso_sha256": "c5bcb1cb7cf46890439c4d411d661cc358b2feb599620d26db559caf0f0996a9",
-    "quad_sha256": "e57f70ed7d799c265a437bdf5c3bf68cc03987fbd9f6d953104ded54b5d256dd",
-    "svg_sha256": "b068b693d4b6c81e1d5f13d19eda487d2566991045a76579ca9a9773b69e95bb",
+    "front_sha256": "87329cb7587c5ce9bc38675a9605c3f36c42f789bf130f5d67bc2f801440e7ab",
+    "iso_sha256": "9cc9a083eabe44c1ef7e290cba9324f679c5acc920b353fc6cb7398a78759c6f",
+    "quad_sha256": "6905444d7a9723b0f91132e69ee2f3259e347b7a39bd698beddc08048dcc065b",
+    "svg_sha256": "6a6813009e76494777916275c9c06435eb92d413538e9545bd0e6e09c9f824a8",
     "observations": "Quad: steel, T-slot head, even finish.",
-    "blueprint_observations": "REV 03 sheet: end projection with the T silhouette; radial section at z*; both iso cells; axial schematic showing the T profile."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): shaded front elevation (Ø20.00 head, Ø8.00 shank and neck, 60.00 overall, 12.98/7.98/5.00 head dims), end view A from +Z (three pockets), shaded isometric; sheet note: GLB mesh reconstructed via STEP, shaded."
   },
   "finger-pull-cutter": {
-    "front_sha256": "7d6eb5a7fc1ffc5c0e98be6f44c8a207c214d1b88b6948efde8771a5730a9cb1",
-    "iso_sha256": "072a33b2dd694a961ad38433da61dea623f9b1835581d70ab06095d81bd6c753",
-    "quad_sha256": "38b9906bd5201b5f286aecb8557090264e4867ee322c155af37d4822dc0cc8a4",
-    "svg_sha256": "b9abb6733c05574f83ed1459aece2e5f1d4d4c4504113ca654503e8b9a0c6b76",
+    "front_sha256": "ae39ad3719e0de21706deec905c92c523a322839906b8deeeddf60bd08280229",
+    "iso_sha256": "780a7e03ad0772d7870b7e8c8b11f8622049897156bcaf2bfeeaa14522c9a78d",
+    "quad_sha256": "8b87bf81477dfca60a9ae31e1f26002ecde52eee9a5da58e69524e8644d939ac",
+    "svg_sha256": "74fe5e2b0ac39fcc9f62a55a3ef04fb70b368f64d841df27b8397def6e99a127",
     "observations": "Quad: steel, wide shallow head.",
-    "blueprint_observations": "REV 03 sheet: end projection with the wide cutting circle; radial section at z*; both iso cells; axial schematic with shallow H1."
+    "blueprint_observations": "SolidCraft A3 sheet (5:2): wireframe front elevation (Ø8.00 shank, mushroom profile head), end view A from +Z (two-flute profile), wireframe isometric; overall REF 60 note; source geometry from GLB mesh, reconstructed faces."
   },
   "grooving-saw-blade": {
-    "front_sha256": "7ad589089e6bf646391c5a08a1c9b8d50fe043f2c1b820d8b1d4746cf7556610",
-    "iso_sha256": "fdc46db5b5513ad14348209da2dbdc8133af12f017a968f0859f89bde1363440",
-    "quad_sha256": "43e0620a7d9fd20b184f0470fb0996a449e571f7c48c5590cc33f25b6ff1c0b0",
-    "svg_sha256": "d9682b5c8ea59309c2181f20bb5fd4f51c25c2a9f51a5a2a40dade8a459d1d31",
+    "front_sha256": "f9a41daf51090e8ca3e7aa83e9568f25a2c1ad02227b2a5b1c6315b250707031",
+    "iso_sha256": "2086fd558fd01bd73fb2d296202ee15f2798a437427e7245a692e1c5ec09f238",
+    "quad_sha256": "f78e38c5f586d1e71dec45161af0c9128832c55dc06abe983d937e21aa95eb3e",
+    "svg_sha256": "e1cdfd603a5f398d93dec044e8d917f18b2e9fd0494bb7d6db0194cf5dfa94f4",
     "observations": "Quad: steel disc with teeth.",
-    "blueprint_observations": "REV 03 sheet: end projection of the disc with cutting circle; radial section at the saw point (z*=0); both iso cells; axial schematic with the disc thickness."
+    "blueprint_observations": "SolidCraft A3 sheet (1:1): top view of the disc face (119.99 across, 22.00 bore, 24 inserts), shaded isometric disc; spec note: cutting diameter actual (STEP) 119.7 against definition nominal 120."
   }
 }

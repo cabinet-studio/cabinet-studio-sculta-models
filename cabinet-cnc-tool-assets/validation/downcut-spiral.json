@@ -7,16 +7,16 @@
   "parts": [
     "tool_body"
   ],
-  "triangles": 5410,
+  "triangles": 5420,
   "budget": 30000,
   "sculta": {
     "ok": true,
     "invariants": {
       "tool_body": {
-        "verts": 2707,
-        "edges": 8115,
-        "faces": 5410,
-        "tris": 5410,
+        "verts": 2712,
+        "edges": 8130,
+        "faces": 5420,
+        "tris": 5420,
         "euler": 2,
         "genus": 0,
         "watertight": true,
@@ -27,11 +27,11 @@
         "degenerate_faces": 0,
         "nan_verts": 0,
         "components": 1,
-        "signed_volume": 1643.3052834879138,
-        "volume": 1643.3052834879138,
-        "surface_area": 1232.572583270625,
+        "signed_volume": 1643.3052833830473,
+        "volume": 1643.3052833830473,
+        "surface_area": 1232.572582846038,
         "bbox_min": [
-          -3,
+          -3.000000000000151,
           -3,
           0
         ],
@@ -41,7 +41,7 @@
           60.00000000000001
         ],
         "size": [
-          6,
+          6.000000000000151,
           6,
           60.00000000000001
         ],
@@ -49,9 +49,9 @@
           "back": 14,
           "bottom": 159,
           "left": 56,
-          "loft": 3435,
-          "side": 1520,
-          "top": 226
+          "loft": 3439,
+          "side": 1524,
+          "top": 228
         }
       }
     },
@@ -111,16 +111,15 @@
       "TOROIDAL_SURFACE": 0,
       "B_SPLINE_SURFACE": 0,
       "B_SPLINE_CURVE": 0,
-      "PLANE": 3444,
-      "ADVANCED_FACE": 3446
+      "PLANE": 3448,
+      "ADVANCED_FACE": 3450
     }
   },
   "svg": {
-    "bytes": 133444
+    "bytes": 532384
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 10
+    "dimensions": 1
   },
   "glb": {
     "images": [
@@ -149,8 +148,8 @@
     ]
   },
   "raw": {
-    "binLength": 190512,
-    "binSha256": "c308cbe63ec5b5eac98e640e362c576bbcc345bb6b279bae199781bd1b505dd4"
+    "binLength": 191596,
+    "binSha256": "21be7f132dbc92a8b8089efa0991165d5bccf09bd4d1345ca4f9730703141a78"
   },
   "visual": {
     "reviewed": false,

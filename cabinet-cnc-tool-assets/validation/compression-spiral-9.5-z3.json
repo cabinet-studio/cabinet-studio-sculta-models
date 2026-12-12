@@ -7,16 +7,16 @@
   "parts": [
     "tool_body"
   ],
-  "triangles": 8910,
+  "triangles": 8894,
   "budget": 30000,
   "sculta": {
     "ok": true,
     "invariants": {
       "tool_body": {
-        "verts": 4457,
-        "edges": 13365,
-        "faces": 8910,
-        "tris": 8910,
+        "verts": 4449,
+        "edges": 13341,
+        "faces": 8894,
+        "tris": 8894,
         "euler": 2,
         "genus": 0,
         "watertight": true,
@@ -27,32 +27,32 @@
         "degenerate_faces": 0,
         "nan_verts": 0,
         "components": 1,
-        "signed_volume": 5206.899157220088,
-        "volume": 5206.899157220088,
-        "surface_area": 2585.543411845261,
+        "signed_volume": 5206.899157220222,
+        "volume": 5206.899157220222,
+        "surface_area": 2585.543411606434,
         "bbox_min": [
           -4.762500000000001,
-          -4.762499999999999,
+          -4.762500000000001,
           0
         ],
         "bbox_max": [
-          4.762500000000001,
+          4.762499999999999,
           4.762499999999999,
           76
         ],
         "size": [
-          9.525000000000002,
-          9.524999999999999,
+          9.525,
+          9.525,
           76
         ],
         "tags": {
-          "back": 29,
+          "back": 28,
           "bottom": 469,
           "front": 4,
           "left": 37,
           "loft": 5639,
-          "side": 2477,
-          "top": 255
+          "side": 2471,
+          "top": 246
         }
       }
     },
@@ -147,11 +147,10 @@
     }
   },
   "svg": {
-    "bytes": 162896
+    "bytes": 970239
   },
   "blueprint": {
-    "views": 4,
-    "dimensions": 11
+    "dimensions": 2
   },
   "glb": {
     "images": [
@@ -180,8 +179,8 @@
     ]
   },
   "raw": {
-    "binLength": 323704,
-    "binSha256": "1df8e6fb5ffccdec1c81a149ecc226df45120369953ab589a33b2f8fca52d8d3"
+    "binLength": 322904,
+    "binSha256": "9eabe769bfda1ef9ba6dc6eca9ef5fecee9cd83864382ee189c028cee9c74e16"
   },
   "visual": {
     "reviewed": false,
