@@ -14,16 +14,16 @@ definitions; measure a real holder before trusting them.
 
 ## Catalogue (8)
 
-| id | Interface | Gauge | Nut Ø × thread | Collet clamp |
-|---|---|---|---|---|
-| iso20-er16 | ISO20 | 49.8 mm | Ø32 × M22x1.5 | ER16 0.5–10 mm |
-| iso20-er20 | ISO20 | 49.8 mm | Ø35 × M25x1.5 | ER20 0.5–13 mm |
-| iso30-er16 | ISO30 | 50 mm | Ø32 × M22x1.5 | ER16 0.5–10 mm |
-| iso30-er20 | ISO30 | 50 mm | Ø35 × M25x1.5 | ER20 0.5–13 mm |
-| iso30-er25 | ISO30 | 50 mm | Ø42 × M32x1.5 | ER25 1–16 mm |
-| iso30-er32 | ISO30 | 60 mm | Ø50 × M40x1.5 | ER32 2–20 mm |
-| iso30-er40 | ISO30 | 60 mm | Ø63 × M50x1.5 | ER40 2–26 mm |
-| hsk63f-er32 | HSK63F | 70 mm | Ø50 × M40x1.5 | ER32 2–20 mm |
+| id          | Interface | Gauge   | Nut Ø × thread | Collet clamp   |
+| ----------- | --------- | ------- | -------------- | -------------- |
+| iso20-er16  | ISO20     | 49.8 mm | Ø32 × M22x1.5  | ER16 0.5–10 mm |
+| iso20-er20  | ISO20     | 49.8 mm | Ø35 × M25x1.5  | ER20 0.5–13 mm |
+| iso30-er16  | ISO30     | 50 mm   | Ø32 × M22x1.5  | ER16 0.5–10 mm |
+| iso30-er20  | ISO30     | 50 mm   | Ø35 × M25x1.5  | ER20 0.5–13 mm |
+| iso30-er25  | ISO30     | 50 mm   | Ø42 × M32x1.5  | ER25 1–16 mm   |
+| iso30-er32  | ISO30     | 60 mm   | Ø50 × M40x1.5  | ER32 2–20 mm   |
+| iso30-er40  | ISO30     | 60 mm   | Ø63 × M50x1.5  | ER40 2–26 mm   |
+| hsk63f-er32 | HSK63F    | 70 mm   | Ø50 × M40x1.5  | ER32 2–20 mm   |
 
 ISO tapers are 7:24 with the gauge plane at the taper big-end face
 (ISO30: gauge Ø31.75, 48 mm taper; ISO20: gauge Ø22.225, 35 mm taper and
@@ -38,20 +38,24 @@ collet sits on an 8° seat with extraction groove and slots, recessed
 no cutting geometry); pull studs are profiled parts (head/neck/shoulder/
 projection in each definition). The metadata envelope remains
 holder-only (body + nut) cylinder bands from z=0 to the gauge length.
-Blueprints are REV 02 sheets: side elevation | section A–A | end view,
-plus a dimension schedule distinguishing the installed collet bore from
-the family clamp range. Scope deliberately excludes BT/CAT
-metal-milling holders, ISO25, long ER11 chucks and shrink-fit holders.
+Blueprints are SolidCraft A3 redraws (per-id `.svg` files in
+`exports/blueprints/`), with dimension schedules distinguishing the
+installed collet bore from the family clamp range. Scope deliberately
+excludes BT/CAT metal-milling holders, ISO25, long ER11 chucks and
+shrink-fit holders.
 
 ## Regenerate
 
+Requires Bun >= 1.4.0 (root `bun install --frozen-lockfile` installs the pinned sculta-3d@0.4.6 engine) and Blender on PATH or via `BLENDER_BIN` (previews render through the shared `shared/preview.ts` + `shared/preview.py`). `--check --all` needs only the engine.
+
 ```sh
-node scripts/build.mjs --id iso30-er32
-node scripts/build.mjs --all
-node scripts/build.mjs --check --all
-node --test tests/*.test.mjs
+bun scripts/build.ts --id iso30-er32
+bun scripts/build.ts --all
+bun scripts/build.ts --check --all
+bun test tests/holders.test.ts
 ```
 
-Sibling to `cabinet-cnc-tool-assets`: reuses its Sculta engine loader
-(pinned sculta-3d@0.4.6), GLB texture bake and Blender preview script;
-definitions, templates, blueprints and validation are holder-specific.
+Sibling to `cabinet-cnc-tool-assets`: both catalogues share the root
+`shared/` pipeline (pinned sculta-3d@0.4.6 engine loader, GLB texture
+bake, Blender preview script, staged publish); definitions, templates,
+blueprints and validation are holder-specific.

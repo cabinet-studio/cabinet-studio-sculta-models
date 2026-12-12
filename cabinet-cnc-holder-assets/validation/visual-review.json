@@ -1,66 +1,66 @@
 {
   "iso20-er16": {
-    "front_sha256": "dc21fcb40a49baef3658b694ffbbefba011cc90f6511f95adb9f1e2ed9482709",
-    "iso_sha256": "c9bb45253b5bf95d55d52677ee7fd83c306037254bbaca72972e5493a7d03550",
+    "front_sha256": "0addf7c17782a2a20366a9431d37f5a5f30c7e24e9316e2a8638359c74536ac5",
+    "iso_sha256": "0dd2b8b25bbb870920130c71c8cf1265348dde496005f55760a8ee5ec7dbdd40",
     "quad_sha256": "d6ebe4dcae1ff8a07b28ee205d2afc920eadbe5aa0b0e6848bde6dcf01835bfc",
-    "svg_sha256": "41a5781effd8fa401c5907eb5fa54af390e2d35dd4eaa3d0f35bf0f8aaf8d150",
-    "observations": "REV02 sheet reviewed: Damen proportions (35mm taper, flange section, GL49.8 datum at taper big-end), section shows hatched body/nut, tan collet on 8deg seat, tool stub; end view 4 nut slots + 17AF flats chords. Quad viewed: black slotted nut, collet slots in bore, long taper, ball pull stud; no body through nut chamfer.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "svg_sha256": "9d9435fc1dcff5c46deedb37e0439c4c2da2820b9d1350494aba208d39152314",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: Techniks CNC Router Catalog 2022): shaded elevation (Ø32.00 nut, Ø21.00 nose, Ø6.00 tool, 30.00 stickout, 12.00 nut length, 49.80 gauge, 35.00 taper, 128.80 overall), hatched section A-A (Ø8.00 bore), end view B (Ø30.00 flange, Ø22.22, Ø12.02, Ø17.00, four nut slots) and shaded isometric with black slotted nut; spec block: GL 49.8, flange Ø30, nut Ø32 x M22x1.5, collet ER16 Ø17, taper Ø22.225 to Ø12.02 x 35, pull stud M8x1.25, wrench flats 17 AF."
   },
   "iso20-er20": {
-    "front_sha256": "6641916587043dc3e138946aa99518651969672b626dec5b0ed188e71821d8cb",
-    "iso_sha256": "1a83df6575f615ce5435a4ff9e8ee6589f96c290ee87cbf76a0966a573363019",
+    "front_sha256": "b1e2f51c5444472ba608c23c282ef39d4e142429fdaf51127bd69ada3afebad0",
+    "iso_sha256": "a68a4e6a3403f88c7aa6d6e401224fad0691d8ae1e25087817b41a6e82462ca3",
     "quad_sha256": "9534a51bba2e53933b60ac5afcf1f672df020a4a71a2ecf07189bcef52c91175",
-    "svg_sha256": "2abeda4669b2e54586a1f0fa3c90f422cf54c8844e10b987d0b99944846a6f60",
-    "observations": "REV02 sheet reviewed: same ISO20 template, ER20 nut/collet; leaders legible, no collisions. Quad not individually viewed for REV02; same assembly template as viewed iso20-er16/iso30 siblings.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "svg_sha256": "9ab9f01733b4a2c7565edf20b427da61aa0a0b1f122baabebfe803df367dae1b",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: Techniks CNC Router Catalog 2022): shaded elevation (Ø35.00 nut, Ø24.00 nose, Ø8.00 tool, 30.00 stickout, 13.00 nut length, 49.80 gauge, 35.00 taper, 128.80 overall), hatched section A-A (Ø10.00 bore), end view B (Ø30.00 flange, Ø22.22, Ø12.02, Ø21.00, four nut slots) and shaded isometric with black slotted nut; spec block: GL 49.8, flange Ø30, nut Ø35 x M25x1.5, collet ER20 Ø21, taper Ø22.225 to Ø12.02 x 35, pull stud M8x1.25, wrench flats 17 AF."
   },
   "iso30-er16": {
-    "front_sha256": "dc8c114ea9544543a2957a0c5f9c82709b3fd6a014f31442b2104851d3c6f4ad",
-    "iso_sha256": "fc8befd392ea05807433601e033d6fc18e3d7c7b13203f1babe705382712663d",
+    "front_sha256": "9099b7ca35fbb63b4747b3140746fa0b0f34861e02bb9b84c09eea744064251a",
+    "iso_sha256": "1ab3a30450b21d69cbc50379000c7cf18e4a0ce246deb520843eff99ac993596",
     "quad_sha256": "90e837941f4dd343435b3c86d941ced3b673c24992d1443b3070d9fc0fe6b7b5",
-    "svg_sha256": "8a7c62c753dfb129328afbeb980e1494687bb631a698a41a9648496a86269c23",
-    "observations": "REV02 sheet reviewed: small ER16 nut on ISO30 body, section collet tan with bore, end view 4 slots. Quad not individually viewed for REV02; template-identical to viewed iso30-er32 assembly.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "svg_sha256": "4677fc7ad7e0b7be6467f1825800520ade855f0fa66239f05dc1a1e6b749b00b",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: sistemiklein catalog): shaded front elevation (Ø32.00 nut, Ø21.00 nose, Ø6.00 tool, 30.00 stickout, 18.00 nut length, 50.00 gauge, 48.00 taper, 144.50 overall), hatched section A-A (Ø8.00 bore), end view B from +Z (Ø50.00 flange, Ø31.75, Ø17.80, Ø17.00) and shaded isometric with black slotted nut; spec block: GL 50, flange Ø50, nut Ø32 x M22x1.5, collet ER16 Ø17, taper Ø31.75 to Ø17.8 x 48, pull stud M12x1.75."
   },
   "iso30-er20": {
-    "front_sha256": "c6ade7186839483a52aeca2a5b5a376f2f30d5321e30b0532794c1d20a82b029",
-    "iso_sha256": "cf29d52561903711ee7c999b8c2db4af9fbad5e1746536b9fa61a47427df6d90",
+    "front_sha256": "15b2b595a577bdf47646d5a27aa2f9cc3c30fde91d5bd866742b4796b2dceeb7",
+    "iso_sha256": "801392484617d0e6345ea74d92da4f03c343ed6d23d8d0ff7de56156db239235",
     "quad_sha256": "d071b28704e4d91de9f58a7120c616470865b2a085f755ede3af77779310adb9",
-    "svg_sha256": "059d596f7f4ef7151f4c55f6e9d670a6677e12493a19bc2de178cae392dbc928",
-    "observations": "REV02 sheet reviewed: leaders/dims legible. Quad not individually viewed for REV02; template-identical to viewed iso30-er32 assembly.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "svg_sha256": "c7339fa8873083564d26e42de5e05fd8e06befce191e37d08cc26093199ab087",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: sistemiklein catalog): shaded front elevation (Ø35.00 nut, Ø24.00 nose, Ø8.00 tool, 30.00 stickout, 20.00 nut length, 50.00 gauge, 48.00 taper, 144.50 overall), hatched section A-A (Ø10.00 bore), end view B from +Z (Ø50.00 flange, Ø31.75, Ø17.80, Ø21.00) and shaded isometric with black slotted nut; spec block: GL 50, flange Ø50, nut Ø35 x M25x1.5, collet ER20 Ø21, taper Ø31.75 to Ø17.8 x 48, pull stud M12x1.75."
   },
   "iso30-er25": {
-    "front_sha256": "c599f4f56936d3963d9f27d5e097f01eb2ed02b492221a1b2d70c1d81b0019e9",
-    "iso_sha256": "acf30f17b0bfc48941a910254a0a1380f15823519ad94f65203cf6f2eccc1792",
+    "front_sha256": "76f270454d00a1fcfa1c5b220254650d3af8fb26b551d4cf761296d805e074a0",
+    "iso_sha256": "d4bfbfc542709b72568ee778000c9a3a8bc3215038deb6d6271a115599549a2c",
     "quad_sha256": "d62b7a3a9fa93cb3f60d3e4f27a3b00b637c61385f310d95566c6179209bc33b",
-    "svg_sha256": "61350faa7c14521ea8ac299f55815f20535edb04bf70886fffa4f3160fff45a1",
-    "observations": "REV02 sheet reviewed: section/end view legible, schedule retention fits column. Quad not individually viewed for REV02; template-identical to viewed iso30-er32 assembly.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "svg_sha256": "7f106ea44a67a96ae345caf7db0adacb513aeebd79a328258c3c6eafc67cff3e",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: sistemiklein catalog): shaded front elevation (Ø42.00 nut, Ø31.00 nose, Ø12.00 tool, 30.00 stickout, 22.00 nut length, 50.00 gauge, 48.00 taper, 144.50 overall), hatched section A-A (Ø14.00 bore), end view B from +Z (Ø50.00 flange, Ø31.75, Ø17.80, Ø26.00) and shaded isometric with black slotted nut; spec block: GL 50, flange Ø50, nut Ø42 x M32x1.5, collet ER25 Ø26, taper Ø31.75 to Ø17.8 x 48, pull stud M12x1.75."
   },
   "iso30-er32": {
-    "front_sha256": "2c3f6623a2572c5366400cd63bcd6ea349ec69ccaf05d2c11b0d33daf4526b70",
-    "iso_sha256": "b3251d3b7f60865acdff2d8ea865fa38f7a8b1a6100ad7a46461e1086788b724",
-    "quad_sha256": "c0278a141465a26cde5089badf839934f70687ccfcaf74e9b3e18685776f2b72",
-    "svg_sha256": "f9a64edb71a0c82fd88fafe112926d01a107c9a4b96cec98975f0f0e821e5653",
-    "observations": "REV02 sheet reviewed: GL60, 48mm taper, section with hatched body/nut + thread lines, tan collet, tool; end view 6 slots. Quad viewed: nut slots, recessed slotted collet face around tool shank, flange steps, taper, pull stud.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "front_sha256": "7d37b0b2ba072ded043974ae96f6b1282634a74d8519c103176f698fb25a7cd0",
+    "iso_sha256": "1030d52a0a59d3828bacf3ad7a5dcb881c3acc98cbb79471387d1ddfbf4730c3",
+    "quad_sha256": "a844dd7694910b65df92345a994178778b5099d0608e11d6235f477a9cd926ca",
+    "svg_sha256": "65460e18644d3d4b0a59ad65b582782a50eccf061ff05b58c14839e18c19c5da",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: maritool ISO30 ER32 collet chuck page): shaded front elevation (Ø50.00 nut, Ø39.00 nose, Ø12.00 tool, 30.00 stickout, 25.80 nut length, 60.00 gauge, 48.00 taper, 154.50 overall), hatched section A-A (Ø14.00 bore), end view B from +Z (Ø50.00 flange, Ø31.75, Ø17.80, Ø33.00, six nut slots) and shaded isometric with black slotted nut; spec block: GL 60, flange Ø50, nut Ø50 x M40x1.5, collet ER32 Ø33, taper Ø31.75 to Ø17.8 x 48, pull stud M12x1.75."
   },
   "iso30-er40": {
-    "front_sha256": "373cf88f208ab29d517046366546cd9d2218a84b179dd4f31eacbd3059b3cb2f",
-    "iso_sha256": "041cbd9fab1e95e9b1ad9057d7cd6701b44e917d69c2915c45c124e9e555ed10",
-    "quad_sha256": "bba88665d80b4314c2fd8310e5a780154c214c56e3a38a671077901f70774141",
-    "svg_sha256": "c4280e2e1499bf49b8aca800e0d66a53f4138f74d133a65c4b0a26ff566a9027",
-    "observations": "REV02 sheet reviewed: oversize ER40 nut (Ø63 > flange Ø50) in elevation/section/end view; GL60 clear of leaders. Quad not individually viewed for REV02; template-identical to viewed iso30-er32 assembly.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "front_sha256": "bec9060732465c6c69e2084272419f0c645255596b3c2d908326f91b8368da4f",
+    "iso_sha256": "c41796ce2e934e2e1dd073a8e0278936cf61acac25e50d59be0dc789045f39e7",
+    "quad_sha256": "82f8895c784b182e093141784d8712c8e581aa7b92dcc2a12d2cd22c01c7744c",
+    "svg_sha256": "3654050984ef15da906216fe1b37db2567141dd6acf1b9af1875b796ab7c0213",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: sistemiklein catalog): shaded front elevation (Ø63.00 nut, Ø49.00 nose, Ø20.00 tool, 30.00 stickout, 27.00 nut length, 60.00 gauge, 48.00 taper, 154.50 overall), hatched section A-A (Ø22.00 bore), end view B from +Z (Ø50.00 flange, Ø31.75, Ø17.80, Ø41.00) and shaded isometric with black slotted nut; spec block: GL 60, flange Ø50, nut Ø63 x M50x1.5, collet ER40 Ø41, taper Ø31.75 to Ø17.8 x 48, pull stud M12x1.75."
   },
   "hsk63f-er32": {
-    "front_sha256": "403fd8d834cacc0832250cfde1fabbd2d5fca24ad5a832c635aad09a16467bcb",
-    "iso_sha256": "18889c004d988456fa0e18410581038115c2d4069314cd52d584c7863cc40fa5",
-    "quad_sha256": "08f800171817cebbde64d22d5ecfa8417336416f4f8ccd25cfa9a3215f640a0e",
-    "svg_sha256": "bf4c0813ec07c4752b345c403a641774109c3b79e2115d8fe3865aa3fc50c7bb",
-    "observations": "REV02 sheet reviewed: HSK-F taper Ø38.009x25 with gripper groove steps in elevation/section, hollow bore profile, GL70. Quad viewed: face rings with gripper groove, slotted collet in nut bore, tool shank, hollow shank tip view.",
-    "blueprint_observations": "REV02 sheet rendered at 1200x960 and inspected: side elevation + hatched longitudinal section A-A + end view with nut slots/flats, dimension schedule matches definitions, source/verification footer present; minor leader text touches hatch corners on some sheets but remains legible."
+    "front_sha256": "ce4a6330400d3c4d95d4c2777d63229b3b0cc3ff4f7b955c26c925ace9f4e7b2",
+    "iso_sha256": "10de044cbb52224a3cceea623f31527b913e9ebeb5e49fdacab95c377641c9c9",
+    "quad_sha256": "2e235da8202a1c302084724e20afc2bc26a761059c93cd4a9a7b5a68092daaae",
+    "svg_sha256": "90b4774c72235ea5a7675e5cf145677cdaaf50b66b795fcd1c3d4347d89a6e3d",
+    "observations": "SolidCraft A3 sheet viewed as render: shaded elevation, hatched section A-A, end view B and shaded isometric (dimensions and spec block in blueprint_observations). Front/iso/quad preview PNGs are Blender renders regenerated from geometry unchanged from the previously reviewed assembly (validation values within float noise); hashes refreshed from manifest.json.",
+    "blueprint_observations": "SolidCraft A3 sheet (1:1, source: Techniks CNC Router Catalog 2022): shaded front elevation (Ø50.00 nut, Ø39.00 nose, Ø12.00 tool, 30.00 stickout, 26.00 nut length, 70.00 gauge, 25.00 taper, 125.00 overall), hatched section A-A (Ø14.00 bore, hollow taper with gripper-groove steps), end view B from +Z (Ø63.00 flange, Ø38.01, Ø35.51, Ø33.00) and shaded isometric with black slotted nut; spec block: GL 70, flange Ø63, nut Ø50 x M40x1.5, collet ER32 Ø33, hollow taper Ø38.009 to Ø35.51 x 25, gripper groove Ø53 x 5."
   }
 }
